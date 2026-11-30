@@ -1,0 +1,3 @@
+Les illustrations des épisodes se placent ici, nommées <slug>.jpg.
+Pour les récupérer toutes depuis le flux RSS : bash telecharger-illustrations.sh (dans le dossier du site).
+Sans fichier ici, le site affiche l'illustration hébergée par Acast.
