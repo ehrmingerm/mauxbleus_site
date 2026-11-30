@@ -12,7 +12,7 @@
   - saison, episode  numéros, quand ils existent
   - rediff       date de la dernière rediffusion, s'il y en a une
   - image        adresse de l'illustration (sinon illustrations/<slug>.jpg)
-  - deezer, apple  numéros de l'épisode sur ces plateformes
+  - deezer, apple, spotify  identifiants de l'épisode sur ces plateformes
   - description  paragraphes de présentation (repris du flux RSS)
   - citation     extrait de l'épisode (repris de l'ancien site)
   - invite       prénom ou nom de la personne reçue
@@ -43,6 +43,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1743012193579-562c2a03-9088-4254-a322-77f3d536b74c.jpeg",
   "deezer": "732894161",
   "apple": "1000700981999",
+  "spotify": "71EIGHkEgri4QhWzfEXkuY",
   "description": [
    "Dans un autre épisode, nous vous parlions de notre rapport à notre corps. Qu’en est-il quand on prend aussi en compte le miroir que sont les yeux de l’autre ?",
    "Si la maladie psychique est invisible, d’autres maladies sont dites affichantes. C’est notamment le cas de maladies de la peau. Cette dernière en porte visiblement les stigmates, jusqu’à ce qui nous représente le plus fondamentalement : notre visage.",
@@ -79,6 +80,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1739726200890-97978718-9677-4c99-82ac-880a47ae9ba7.jpeg",
   "deezer": "719809151",
   "apple": "1000692871292",
+  "spotify": "2LzvbA55Y4HuVCQcOyTmFW",
   "description": [
    "Plusieurs de nos épisodes ont été consacrés aux troubles des conduites alimentaires : anorexie, boulimie, hyperphagie. Au sein de ces troubles, ainsi que dans de nombreux autres, le rapport à soi, et en particulier à son corps, est perturbé.",
    "Dans notre société de l’image, il nous a paru important d’interroger cette relation particulière que nous entretenons avec notre enveloppe charnelle. Il s’agira aussi de mettre en lumière certains facteurs sociétaux qui peuvent la mettre à mal.",
@@ -118,6 +120,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1736709057511-cfb96399-439c-4334-b9d1-f7b147cde70d.jpeg",
   "deezer": "707802361",
   "apple": "1000683705470",
+  "spotify": "2MMEglvwWP7Yne3zFbHEGk",
   "description": [
    "Chez beaucoup de personnes vivant avec une pathologie chronique, les questions et remarques autour de la parentalité peuvent devenir oppressantes.",
    "Elles peuvent être le fait de l’entourage, proche ou moins proche, mais aussi des professionnels de santé. Ces derniers ne sont pas exempts de préjugés sur les personnes en situation de handicap psychique.",
@@ -154,6 +157,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1732033358844-8f1294cb-9d66-47df-8b4e-fd4a3347a72c.jpeg",
   "deezer": "690665111",
   "apple": "1000677542734",
+  "spotify": "5GKLmV7tqQrNiO2HTOoTRL",
   "description": [
    "Si, dans la majorité des cas, l'entourage est une ressource qui contribue au bien-être, il y a des fois où la famille peut aussi être source de souffrance. Des événements de vie viennent bousculer un système, parfois déjà fragile.",
    "Aujourd'hui, nous recevons Zoé, une jeune fille qui a perdu sa mère suite à plusieurs récidives de cancer. Ce décès a déchiré sa famille et modifié sa propre trajectoire. Elle nous parle de comment ces événements de vie l'ont menée progressivement à des troubles psychiques."
@@ -188,6 +192,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1728723919788-ad996006-bd0b-49f3-b36f-c5a119b530fb.jpeg",
   "deezer": "678906381",
   "apple": "1000672952196",
+  "spotify": "6KtDAN8BPDYcfufub0kJp7",
   "description": [
    "Bien qu’elle touche entre 1 et 2% de la population, dont 75% de femmes, la dermatillomanie, aussi appelée acné excoriée, est un trouble méconnu.",
    "Faisant partie de la grande famille des troubles obsessionnels et compulsifs, la dermatillomanie consiste à se triturer la peau jusqu’à provoquer des lésions, qui peuvent laisser des cicatrices indélébiles. L’intensité de ces comportements peut varier avec le temps, mais ils peuvent aussi persister toute la vie.",
@@ -223,6 +228,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1724002351256-e31f0b93-1d4f-4373-80aa-289d6b1e83f6.jpeg",
   "deezer": "661529811",
   "apple": "1000665812834",
+  "spotify": "313NU2BObGP3EYvVLlU0pf",
   "description": [
    "Depuis quelques années, on entend de plus en plus parler de TDA et de TDAH. Deux acronymes pour dire trouble déficitaire de l’attention avec ou sans hyperactivité. Leurs multiples formes possibles et les comportements avec lesquels leurs symptômes peuvent être confondus en font des troubles parfois complexes à diagnostiquer.",
    "Un autre point noir est que l’on a pointé la lumière essentiellement sur la présentation de ces troubles dans l’enfance. Mais ils sont également présents chez l’adulte, avec une errance diagnostique et thérapeutique parfois importante.",
@@ -257,6 +263,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1719775787800-d965291ffc18c4e516ba5cdfafbc49f7.jpeg",
   "deezer": "647111252",
   "apple": "1000660724615",
+  "spotify": "0kXLTnr7p0DxvTJYOs92Wb",
   "description": [
    "Nos témoins en parlent fréquemment : il peut être difficile de se repérer dans le système de soins en santé mentale. Pour accompagner les personnes vivant avec un trouble psychique, il existe sur le territoire français plusieurs centres ressources, dont les missions vont de l’orientation à la mise en réseau ou encore au recensement des structures en passant par des projets de recherche.",
    "Pour en parler, nous sommes allés à la rencontre de l’équipe du CÉAPSY, le centre ressources troubles psychiques d’Île de France, qui nous explique comment fonctionne une telle structure.",
@@ -296,6 +303,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1714913440433-c5f37394228cdff0dd7a98d62c95f3f4.jpeg",
   "deezer": "629764702",
   "apple": "1000654609107",
+  "spotify": "7ca61Zk4LJDbHIn2dZmLzc",
   "description": [
    "Le deuil est une épreuve à laquelle nous serons toutes et tous confronté-e-s. Il s’agit souvent d’une période durant laquelle on se remémore les moments, bons comme mauvais, qu’on a pu vivre avec la personne qui vient de nous quitter.",
    "S’il peut ne durer que quelques jours, il peut aussi se dérouler sur de longs mois, voire années ; entrainer des symptômes anxieux ou dépressifs persistants.",
@@ -331,6 +339,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1713118945236-98b426287cc0333322dff341fa59b74c.jpeg",
   "deezer": "622925691",
   "apple": "1000652420557",
+  "spotify": "3vKcIl1pg3j7oTLWhVkjrz",
   "description": [
    "Avec la dépression, les troubles anxieux font partie des troubles psychiques les plus fréquents. Si l’anxiété est un mécanisme normal quand elle est temporaire et justifiée par une situation, elle peut devenir envahissante et durable.",
    "Souvent accompagné de symptômes physiques divers, le trouble anxieux généralisé peut être comparé à un sentiment excessif et constant d’insécurité et d’inquiétude. Et ce jusqu’à interférer avec les activités quotidiennes et les relations sociales.",
@@ -365,6 +374,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1708863064228-55a2ab3ef2aa7cba61da45285e254cd1.jpeg",
   "deezer": "606613972",
   "apple": "1000646757470",
+  "spotify": "6P88GhiGaXydFUGfL8CkYW",
   "description": [
    "Il y a quelques semaines, nous vous emmenions au Congrès Français de Psychiatrie pour aller à la rencontre de la diversité des métiers et des pratiques en psychiatrie. Aujourd'hui, nous vous invitons au congrès de l'Encéphale.",
    "On le sait, la France est confrontée à une pénurie de médecins et la psychiatrie n'est pas en reste. Nous avons donc souhaité interroger plusieurs étudiants et jeunes psychiatres sur leur choix de spécialité. Ils appellent les autres étudiants à faire comme eux, choisir psychiatrie.",
@@ -400,6 +410,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1708261711581-dd2f453157539c92b888b786d18353b4.jpeg",
   "deezer": "604358682",
   "apple": "1000645796361",
+  "spotify": "0ignY5exPQU3Zfknh6GpHd",
   "description": [
    "Si les troubles dépressifs peuvent fréquemment être pris en charge de manière efficace, il arrive des cas dans lesquels les traitements ne permettent pas à la personne en souffrance de se rétablir de manière satisfaisante.",
    "On parle de dépression résistante, et cela concerne jusqu’à un tiers des personnes souffrant de dépression sévère. Certains facteurs prédisposent à l’échec du traitement classique, comme par exemple la présence d’autres troubles, comme des douleurs chroniques.",
@@ -434,6 +445,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1705228939364-b8f7dcb176e534b908f5fd61204da6b5.jpeg",
   "deezer": "593248652",
   "apple": "1000641635067",
+  "spotify": "3J7f0mQNgLkSfs2ZC45YsB",
   "description": [
    "11 millions. C’est le nombre d’hommes et des femmes en France qui portent régulièrement assistance à un proche malade ou en situation de handicap.",
    "Quand on parle des aidants, c’est généralement pour dire à quel point leur engagement est difficile. Et pour cause, il n’existe quasiment aucun dispositif d’aide pour les aidants. L’épuisement peut donc vite arriver, a fortiori lorsque l’aidant doit jongler entre vie personnelle, vie professionnelle et relation d’aidance.",
@@ -477,6 +489,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1703870276549-4787ec46f5896ee5b72396ae4de39c3b.jpeg",
   "deezer": "589022512",
   "apple": "1000640032898",
+  "spotify": "1FR8III0erbQuiA5GrevPp",
   "description": [
    "Aujourd’hui nous vous proposons un format différent de celui dont vous avez l’habitude. Pour cet épisode, nous nous sommes posé cette question : mais qui sont donc celles et ceux qui interviennent auprès des personnes en souffrance psychique ?",
    "Nous en avons rencontrés quelques uns lors du dernier Congrès Français de Psychiatrie à Lyon.",
@@ -517,6 +530,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1700417687216-66e36fabb76a5578333622b5d9b4d5d7.jpeg",
   "deezer": "577611132",
   "apple": "1000635361882",
+  "spotify": "51LQCWcDL0cQu0Xnlpy1XW",
   "description": [
    "On estime à 200 000 le nombre de personnes vivant avec le VIH en France. 200 000 personnes qui restent encore fortement stigmatisées, injuriées, culpabilisées, et ce plus de 40 ans après la découverte du virus. 200 000 personnes à qui on prête allègrement un mode de vie délétère, sans rien connaitre de leur histoire ni même de la transmission du virus.",
    "Or, dans de nombreux pays occidentaux, il est depuis quelques années possible de vivre avec ce virus grâce à des traitements efficaces. La séropositivité au VIH n’est plus une condamnation à mort. Cela n’est malheureusement pas le cas dans toutes les régions du monde, posant la question de la solidarité internationale.",
@@ -556,6 +570,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1696834764783-7df19782bcc5b229a8474e9dabf7f136.jpeg",
   "deezer": "564626631",
   "apple": "1000630747855",
+  "spotify": "45y4h9GTr8PgE8ayTaaMJz",
   "description": [
    "Le rythme effréné de notre société moderne, les exigences sans fin, la pression constante pour être toujours plus performant…",
    "Tous ces éléments peuvent nous pousser à nos limites, et parfois même au-delà. Aujourd’hui, nous abordons un sujet qui touche de plus en plus de personnes : le burn-out. Il s’agit d’un épuisement professionnel et émotionnel qui peut avoir des conséquences dévastatrices sur notre santé mentale et physique.",
@@ -591,6 +606,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1694279717989-414bd8f7a06128b9ffb5498e195491ba.jpeg",
   "deezer": "554800535",
   "apple": "1000627924903",
+  "spotify": "2LmfTCkroMruZnADt2J3Lm",
   "description": [
    "Si vous êtes en situation de souffrance psychique, consultez un professionnel de santé, ou composez le 3114. En cas d'urgence, faites le 15.",
    "Cette initiative née du programme Papageno et réalisée en collaboration avec Les Maux Bleus part d’un constat : la difficulté de prononcer le mot « suicide ».",
@@ -626,6 +642,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1694279577643-b845dcf8b046035fbe55b0430a52f705.jpeg",
   "deezer": "553846555",
   "apple": "1000627660576",
+  "spotify": "78pQo0pLshOJmohnaKjRFK",
   "description": [
    "Si vous êtes en situation de souffrance psychique, consultez un professionnel de santé, ou composez le 3114. En cas d'urgence, faites le 15.",
    "Cette initiative née du programme Papageno et réalisée en collaboration avec Les Maux Bleus part d’un constat : la difficulté de prononcer le mot « suicide ».",
@@ -661,6 +678,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1694279507787-06a14d7c99179c2efac46fe35a5b7f7f.jpeg",
   "deezer": "552545375",
   "apple": "1000627395555",
+  "spotify": "2dX8K8NoDkCMut1rILeTvz",
   "description": [
    "Si vous êtes en situation de souffrance psychique, consultez un professionnel de santé, ou composez le 3114. En cas d'urgence, faites le 15.",
    "Cette initiative née du programme Papageno et réalisée en collaboration avec Les Maux Bleus part d’un constat : la difficulté de prononcer le mot « suicide ».",
@@ -698,6 +716,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1690730561287-3d0e9c635771e88491f8c6b715d35466.jpeg",
   "deezer": "535748475",
   "apple": "1000622857401",
+  "spotify": "5VcofXtWbZs5ExjHdZSvek",
   "description": [
    "Avant de vous présenter cet épisode, nous tenons à vous informer que celui-ci évoque le sujet des violences sexuelles. Nous vous conseillons de reporter ou d’être accompagné dans votre écoute si ce sujet provoque un important malaise en vous.",
    "La dissociation traumatique est un mécanisme d'adaptation que l'on retrouve parfois chez les personnes ayant vécu des événements traumatisants, comme un viol ou une agression. Elle se manifeste par une déconnexion avec la réalité, tant externe qu'interne. Les personnes concernées décrivent souvent qu'elles se perçoivent comme des spectatrices de l'événement traumatisant, plutôt que des actrices.",
@@ -739,6 +758,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1688307791464-24ee6cfa2de627ef124417a334fc05f9.jpeg",
   "deezer": "525850565",
   "apple": "1000619064456",
+  "spotify": "6kcOYQbXGqZckHz4yBcEND",
   "description": [
    "Avant de plonger dans ce témoignage, nous tenons à vous informer que le sujet d'aujourd'hui traite de questions sensibles. Nous allons aborder les thèmes du suicide et du harcèlement scolaire. Si vous êtes en situation de souffrance, nous vous invitons à reporter votre écoute ou à être accompagné dans ce moment.",
    "Dans cet épisode, nous rencontrerons Agathe, une jeune femme qui nous partage son histoire personnelle. Agathe a perdu sa sœur il y a quelques années. Diane s’est enlevé la vie sur fond de traumatisme lié au harcèlement scolaire qu’elle a subi quand elle était adolescente. Agathe a alors entreprise une quête d’informations pour comprendre ce qui est arrivé, cherchant des réponses dans les carnets que sa sœur a laissé derrière elle. Elle qui souhaitait devenir écrivaine.",
@@ -784,6 +804,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1684674069576-b9a1a1e97f581f4552e630ae7f18fb75.jpeg",
   "deezer": "510501365",
   "apple": "1000613904156",
+  "spotify": "0AakoN2GA8TSk9SCmoJwFe",
   "description": [
    "Émotions, diagnostic, types de thérapies, innovation, il y a beaucoup à dire. Nous pourrions consacrer de nombreux épisodes à faire le point sur toutes les facettes de la santé mentale, ses troubles et leurs prises en charge.",
    "C’est pourquoi nous recevons aujourd’hui le psychiatre David Gourion qui brossera avec nous des questionnements d’actualité en psychiatrie. Il nous parlera aussi de son livre Guérir nos âmes blessées, paru chez Marabout cette année."
@@ -820,6 +841,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1681668146017-d8edafc4ee09e838cb05025a78efdafe.jpeg",
   "deezer": "500043167",
   "apple": "1000609230210",
+  "spotify": "60lUBlD2Hog2iXg7v3QSyo",
   "description": [
    "Paola Locatelli se confie sur l’envers de la célébrité ; la haine et le harcèlement en ligne mais aussi les images idéalistes de vies qui s’affichent sur nos smartphones et qui peuvent mettre à mal l’amour de soi. Elle partage ses conseils pour apprendre à s’écouter.",
    "« Tes mots, nos maux » est une série podcast sur la santé mentale réalisée par les jeunes bénévoles de l’UNICEF et produite par Place des Sciences et l'équipe des Maux Bleus.",
@@ -856,6 +878,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1681074702091-64c9e1a2632526747a9d712be2b94a44.jpeg",
   "deezer": "497959387",
   "apple": "1000608176845",
+  "spotify": "7AREn6iymH7Pn7FO2qV4tK",
   "description": [
    "Dans ce 1er podcast avec les jeunes de l'UNICEF, Soprano partage ses conseils et raconte le rôle important de la musique dans la construction de son identité et le développement de sa confiance en lui.",
    "« Tes mots, nos maux » est une série podcast sur la santé mentale réalisée par les jeunes bénévoles de l’UNICEF.",
@@ -898,6 +921,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1679253065409-734663b139f51cbb9e0f499aac962e64.jpeg",
   "deezer": "490329037",
   "apple": "1000604887936",
+  "spotify": "7sjbbguzrE0mx7qE6BUXrT",
   "description": [
    "Insultes, moqueries, intimidations… Selon l'UNICEF, près d'un enfant sur trois dans le monde est victime de harcèlement à l'école. En France, ce sont plus de 700 000 enfants qui le subissent chaque année, souvent en silence et sans réaction des témoins. Les conséquences de ce phénomène sont dramatiques pour les victimes, qui peuvent subir des dommages psychologiques et physiques à long terme.",
    "Aujourd’hui, nous recevons Ael, une jeune femme qui a été harcelée pendant plusieurs années par un groupe de camarades de classe. Elle nous raconte son parcours à travers cette période difficile. Charly, son compagnon, psychologue auprès de jeunes, nous donne son point de vue de professionnel."
@@ -933,6 +957,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1671533410541-36272c249c43ec715a9617ed14908b5c.jpeg",
   "deezer": "463627987",
   "apple": "1000590798348",
+  "spotify": "0t7IxHTNxiJ8vs0pf2Dk14",
   "description": [
    "On parle aujourd’hui en santé mentale d’explications biologiques, psychologiques et sociales. L’exemple des addictions est particulièrement éclairant, puisque qu’on y retrouve des prédispositions génétiques, des modes de fonctionnement psychologiques spécifiques, et l’intégration dans un milieu social favorisant la consommation.",
    "Pour en parler, nous recevons aujourd’hui Yann, un homme qui a grandi avec des parents en proie avec plusieurs addictions. Il nous raconte comment il a vécu cette expérience de la maladie d’un proche, et les conséquences que celle-ci a eues sur lui. En effet, il s’est retrouvé lui aussi pris au piège dans la spirale de l’abus d’alcool pendant de nombreuses années. Il appelle aujourd’hui à mieux protéger les enfants exposés à ces situations."
@@ -967,6 +992,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1668953112498-9600bb71a1464772ea0f04ee857476a4.jpeg",
   "deezer": "454437667",
   "apple": "1000586888285",
+  "spotify": "6BKWihemooyOJ5ldTDL5kG",
   "description": [
    "Avant de vous présenter cet épisode, nous tenons à vous avertir que nous y évoquerons le sujet des violences sexuelles. Si vous subissez ou avez subi des violences sexuelles, vous pouvez joindre la ligne dédiée au 3919, ou la police au 17.",
    "Près de 40% des agressions sexuelles sont commises sur des mineurs, et principalement sur des filles dans 8 cas sur 10. Les violences sexuelles sont, dans l’immense majorité des cas, le fait d’une personne masculine, parfois mineure, de l’entourage de la victime.",
@@ -1007,6 +1033,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1667203637484-00499639ec8bcd4e4200144fe6ce0300.jpeg",
   "deezer": "448452757",
   "apple": "1000584429062",
+  "spotify": "5U6TGKN2pg9fQkMXSwWLMo",
   "description": [
    "Le 9 janvier 2022, Stromae nous faisait part de ses idées suicidaires en chantant L'Enfer au journal télévisé de TF1, le plus écouté de France. Depuis, des sportifs et des artistes ont commencé à parler de leurs troubles de santé psychiques et à s'engager dans cette vague de sensibilisation.",
    "Engagée depuis cette année pour cette cause, avec notamment sa participation au Psychodon, la chanteuse Marie-Flore nous fait le plaisir de venir parler dans cette émission. Elle nous livre son point de vue sur la santé mentale dans le milieu artistique et sur l'impact des réseaux sociaux. Ecrire est pour elle une façon de dire la souffrance, comme l'explique le titre de son dernier album Je sais pas si ça va."
@@ -1045,6 +1072,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1665317259261-0ffe7335a30b0508b692ae9bcdfef265.jpeg",
   "deezer": "442732837",
   "apple": "1000582082481",
+  "spotify": "6HQCJGYnyLLQYlJrdINArJ",
   "description": [
    "Avant de vous présenter cet épisode, nous tenons à vous avertir que nous y évoquerons des sujets difficiles, tels que le suicide. Si vous vous sentez mal, n’hésitez pas à reporter votre écoute à un moment plus opportun.",
    "En effet, nous recevons aujourd’hui Elisée, une jeune psychologue dont le père est décédé par suicide. Elle nous parle de son deuil compliqué suite à cet événement si brutal. Elle évoque aussi son double regard de fille et de psychologue, et l’aide que lui a apporté l’association Empreinte à qui elle souhaite dédier cet épisode. On estime que plus de 130 personnes sont impactées par un suicide, et jusqu’à 15 très fortement, notamment la famille et les amis proches."
@@ -1078,6 +1106,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1663147056314-e6e4b4b2c3601ef415aee87bde2076b9.jpeg",
   "deezer": "434067647",
   "apple": "1000579509330",
+  "spotify": "1h98k3Q4j3GPWE2UXpmwfF",
   "description": [
    "La maladie mentale, comme on a pu le voir dans nos précédents épisodes reste obscure pour beaucoup. La banalisation de noms de troubles dans le langage courant contribue aussi à minimiser la souffrance des personnes concernées par un trouble psychique.",
    "C’est pour battre en brèche les idées reçues qu’un collectif d’auteurs auquel nous avons eu le plaisir de participer lance aujourd’hui un ouvrage aux éditions de l’Atelier, intitulé « En finir avec les idées fausses sur la psychiatrie et la santé mentale ».",
@@ -1123,6 +1152,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1660144470525-35c55e5ffe167c681c8b34a4a0b9a99e.jpeg",
   "deezer": "422928587",
   "apple": "1000575706323",
+  "spotify": "7hCkXD7dn21fyOoIvt9OVr",
   "description": [
    "Avec Paula, nous avions interrogé la place des enfants dans une famille touchée par un trouble psychique. Qu’en est-il des frères et sœurs de personnes touchées ? Peu de travaux sont réalisés pour étudier la question de grandir avec un frère ou une sœur concerné par un trouble de santé mentale. Aujourd’hui, ces deux angles seront abordés dans le témoignage, puis commentés par une psychologue. En effet, notre témoin nous permet d’aborder la place de la fille, sous un angle nouveau, mais aussi la place de la sœur.",
    "Ainsi, nous recevons Chloé, dont le frère et le père vivent avec un trouble bipolaire. En deuxième partie, Chloé échangera avec Hélène Davtian, psychologue spécialisée dans la prise en charge des fratries qu’elle connait depuis plusieurs années."
@@ -1166,6 +1196,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1658991132847-47df684d11bb33993ad598bf09b4f2e7.jpeg",
   "deezer": "419271037",
   "apple": "1000571387978",
+  "spotify": "22G2PgenGcgbnFPadufseJ",
   "description": [
    "Le spectre des troubles bipolaires comporte plusieurs troubles. Avec Thomas, nous avions déjà évoqué le trouble bipolaire de type 2, qui se différencie du type 1 par une sévérité moindre et l’absence de caractéristiques psychotiques.",
    "Un troisième trouble, moins connu mais plus fréquent, est la cyclothymie. Elle se manifeste par la survenue de périodes d’humeur tantôt déprimée tantôt augmentée, mais dont l’intensité ne suffit pas pour être cliniquement qualifiées d’épisode dépressif majeur ou d’épisode hypomaniaque. Une anxiété forte est souvent présente, au côté de l’abus de substances, telles que l’alcool ou certains médicaments. La cyclothymie concernerait jusqu’à 1% de la population, et pourrait être dans certains cas annonciateurs d’un trouble bipolaire caractérisé de type 2.",
@@ -1210,6 +1241,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1657349256779-e73c5a35d537204f995f2b67f5defe71.jpeg",
   "deezer": "668765591",
   "apple": "1000669208311",
+  "spotify": "2EGkVSM89trxQDa66eJ1lW",
   "description": [
    "L’anorexie et la boulimie sont sans doute les troubles des conduites alimentaires les plus connus. Le plus fréquent, pourtant, est l’hyperphagie. Comme son nom l’indique, l’hyperphagie se manifeste principalement par le fait de manger beaucoup. Beaucoup plus qu’une personne non concernée ne pourrait manger dans le même laps de temps.",
    "Après une crise, des sentiments de dégoût de soi, de culpabilité et de honte pointent généralement le bout de leur nez. Contrairement à la boulimie, dans laquelle les crises sont suivies de comportements compensatoires visant à contrôler son poids, l’hyperphagie se caractérise par une absence de compensation et mène souvent au surpoids, voire à l’obésité.",
@@ -1246,6 +1278,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1656486709460-052aa9738defeee999790347fab65209.jpeg",
   "deezer": "399241357",
   "apple": "1000568200611",
+  "spotify": "3mQPodFXn8QvrFdmMJnMLK",
   "description": [
    "Un jour ou l’autre, 1 personne sur 5 sera touchée personnellement par un trouble psychique. Statistiquement, il est donc quasiment certain que l’une ou l’un de vos proches connaitra un problème de santé mentale. Au-delà de la souffrance vécue par la personne touchée, qu’en est-il du ressenti de l’entourage, en particulier de la famille, des enfants ?",
    "Dans les réunions associatives, on rencontre souvent des parents d’enfants souffrant d’une pathologie mentale. Les témoignages des filles et fils de se font plus rares. Pourtant, ils existent, leur parole compte. Les enfants peuvent aussi remplir le rôle d’aidant, de proche accompagnant. Sans même s’en rendre compte.",
@@ -1290,6 +1323,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1655284881425-e0b49ba14835604c2458655f5d4f757f.jpeg",
   "deezer": "836953632",
   "apple": "1000746767631",
+  "spotify": "30XykFhtvdTNg3MzRQYbIG",
   "description": [
    "Touchant un peu moins de 10% de la population, l’anxiété sociale peut être un enfer. Se sentir observé de toute part, avoir l’impression d’être jugé en permanence, avoir honte de choses que les autres n’ont très probablement pas remarquées et surtout qui n’ont rien de honteuses. Ses manifestations sont diverses et envahissantes.",
    "L’être humain est un animal social. Le contact avec l’autre est un besoin ancré au plus profond de nous. Or, quand des tourments rendent ce besoin impossible à satisfaire, cela ne peut être sans conséquence. Les palpitations, maux de ventre, tremblements, rougissements conduisent petit à petit à éviter toute situation sociale, au risque d’un isolement, d’une perte d’emploi, d’une dépression et au final d’un handicap majeur.",
@@ -1337,6 +1371,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1644424715683-229e10bb3607ffd7f9cecbe37f412153.jpeg",
   "deezer": "362237282",
   "apple": "1000550614700",
+  "spotify": "2pGfoX30CK32yKjiwJbTMN",
   "description": [
    "Produits sucrés, séries télé, shopping, on a toutes et tous des choses qui nous font du bien et nous réconfortent. On se dit souvent addict à quelque chose, comme si l’addiction était un phénomène banal.",
    "Se pose alors la question de ce qu’est vraiment une addiction. Peut-on utiliser ce mot à toutes les sauces ? Si on pose la question, vous avez sans doute déjà la réponse…",
@@ -1373,6 +1408,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1642614355455-903c91f0c7a2e07c2ef203e5f743d1b7.jpeg",
   "deezer": "355679102",
   "apple": "1000548415794",
+  "spotify": "7CnglghGeJ78gB6ep2ivJa",
   "description": [
    "Selon une étude parue en 2021, 50% des Français auraient peur d’être jugés négativement s’ils parlaient de leurs difficultés psychiques à leur entourage, et 36% n’en verraient pas l’intérêt. Pourtant, il n’y a aucune honte à souffrir d’un trouble psychique.",
    "Ce sentiment de honte est sans doute dû à l’association encore très présente entre santé mentale et « folie », terme fourre-tout sous lequel on regroupe à peu près tout ce que la société rejette. Parler de sa santé mentale, ou pire encore dire être suivi par un professionnel de santé mentale, reviendrait se mettre à la marge de la société. Les préjugés et clichés sont rudes et persistants autour de la prise en charge psychiatrique et psychologique. En parler et expliquer restent les seules manières de favoriser le franchissement de la porte d’un professionnel pour enfin accepter que la santé mentale ne vaut pas moins que la santé physique.",
@@ -1417,6 +1453,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1641378572862-590c13da77637ac4539159e42993c394.jpeg",
   "deezer": "667736221",
   "apple": "1000547047260",
+  "spotify": "0zdnP0YPlguL6Xg5YTcHEX",
   "description": [
    "S’il est possible de mettre certains éléments du réel sur la table commune pour en discuter, il y en a d’autres qui ne se partagent pas. Quand une personne se retrouve entièrement plongée dans une réalité qui lui est propre et qui ne peut être partagée avec autrui, on parle de délire. Etymologiquement, le délire renvoie à l’idée d’une sorte de piste, d’un déraillement.",
    "Sortir des sentiers battus de la réalité peut mener à un long voyage, loin des siens, et loin de soi. Sur les conseils d’un ami, notre invitée a décidé de faire le récit de ce voyage, en collectant autant d’informations qu’elle le pouvait auprès de son entourage. En effet, comment garder la trace d’une expérience aussi intense quand on n’en a quasiment plus aucun souvenir si ce n’est la douleur ?",
@@ -1457,6 +1494,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1639558235396-e6de839043ce105681faa8ee4d96f094.jpeg",
   "deezer": "348574981",
   "apple": "1000545107654",
+  "spotify": "15mq6EO94DKUnC4BJVIpY9",
   "description": [
    "Mettre des mots sur ses maux est souvent une libération. Ce travail de catharsis, souvent difficile, qui consiste à revivre mentalement ses expériences douloureuses pour les coucher sur un support peut lui-même être désagréable, mais il est nécessaire. Parler, c’est un bon moyen d’évacuer ses souffrances. C’est aussi un moyen de transmettre, donner à d’autres des clés pour éviter de vivre les mêmes événements.",
    "Cependant, des questions se posent. Que dire, que taire ? Où poser les limites du témoignage ? Comment ne pas dépasser son rôle et empiéter sur celui des professionnels de santé ? Témoigner, oui. Mais, surtout et avant tout, pour être la porte d’entrée vers une prise en charge professionnelle.",
@@ -1492,6 +1530,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1638376046670-2769e80d7fa6ec14a2eac5873b5eb748.jpeg",
   "deezer": "345413892",
   "apple": "1000543673900",
+  "spotify": "1GuMb677cqP0fTgVIMtLSk",
   "description": [
    "Mathieu, c’est le prénom qu’aurait du porter notre invité s’il était né dans un corps de garçon. Cependant, il est né avec un sexe biologique de fille. Les années passant, il s’est rendu compte que ce qu’il était au fond de lui n’était pas ce que son corps lui imposait d’être : il préférait les jeux culturellement pratiqués par les garçons, il préférait qu’on le genre au masculin et qu’on utilise un pendant masculin de son prénom de naissance.",
    "Reçue avec bienveillance par ses amis et sa famille, la discordance entre son genre et celui qu'on lui avait assigné à la naissance l’a malgré tout fait souffrir pendant plusieurs années avant de trouver un chemin vers le mieux-être. A l’heure actuelle, il n’est pas possible d’avoir une estimation fiable du nombre de personnes concernées par la transidentité, en raison des représentations sociétales ancrées qui ne favorisent ni la reconnaissance, ni l’accompagnement vers l’accomplissement de soi.",
@@ -1531,6 +1570,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1637163493667-bffbbc88ae2b515d26693180d4d5a0a5.jpeg",
   "deezer": "664582101",
   "apple": "1000542274504",
+  "spotify": "1nzA8GzVBqrjarlV217prW",
   "description": [
    "Borderline. Un mot, comme ça. Souvent utilisé pour qualifier des propos à la limite du tolérable, ou quelqu’un se comportant de manière inappropriée. Ce que beaucoup ignorent encore, c’est que ce terme est également le nom d’un trouble de la personnalité.",
    "Le trouble de la personnalité borderline, ou état-limite, touche plus d’une personne sur 50. La personne qui en souffre doit souvent réaliser un travail permanent d’équilibriste pour réussir à maintenir une certaine stabilité de l’image de soi, de l’humeur, des émotions et des relations, tant à soi qu’aux autres. Entre idéalisation et détestation, la vie sociale et l’estime de soi s’en trouvent fortement impactées. Peur de l’abandon, colères féroces, comportements impulsifs, ou encore automutilations comptent parmi les principaux symptômes de l’état-limite.",
@@ -1567,6 +1607,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1635954489910-59dc950bf2c65f65113f9b369d50fdda.jpeg",
   "deezer": "338937282",
   "apple": "1000540678761",
+  "spotify": "5vcvhKvS1CfA6dn5159oHQ",
   "description": [
    "Attentat, terrain de guerre, accident grave, agression physique, migration forcée, viol, malheureusement, nous sommes toutes et tous susceptibles de subir un jour un événements qui laissera des séquelles psychiques au long court. Dans certains cas, notamment lorsque le traumatisme survient pendant l'enfance, l’événement traumatique peut être suivi de multiples manifestations insidieuses : troubles anxieux et dépressif, phobies, évitement, cauchemars, …",
    "Jusqu’au jour où le passé refait vraiment surface, comme un éclair dans le brouillard. C’est à partir de là que le travail de reconstruction peut commencer. Un chemin parfois long et sinueux mais dont il est possible d’arriver au bout.",
@@ -1601,6 +1642,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1632740155405-a8905bf0b0b1a84604fe9a6ec99fe7fc.jpeg",
   "deezer": "331084272",
   "apple": "1000537162948",
+  "spotify": "2MGLr23cGVO88sWKMD58jO",
   "description": [
    "Chez les jeunes, le suicide est la deuxième cause de mortalité après les accidents de la route. Au total, on compte chaque année en France plus de 9000 décès par suicide et plus de 200 000 tentatives. Contrairement à ce que l’on a tendance à croire, le passage à l’acte suicidaire n’a pas d’origine unique et tous les groupes de la population ne sont pas également touchés.",
    "Il est également commun de penser que parler de suicide serait dangereux car cela pourrait déclencher des passages à l’acte. On en fait donc un tabou qui ne favorise ni les relations d’aide et de soutien, ni la prise en charge. Nous nous devons d’aborder tous les sujets, surtout ceux dont on a fait des tabous. En parler, oui. Mais pas n’importe comment. C’est là que se situe le véritable enjeu.",
@@ -1636,6 +1678,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1631605797048-ee682c7e28951e49f52c7d75b51809f1.jpeg",
   "deezer": "327549002",
   "apple": "1000535466886",
+  "spotify": "7soksWBP2IMpsstNH9N1yq",
   "description": [
    "Les troubles schizophréniques sont l’archétype des troubles psychiques stigmatisés. On en a tellement dénaturé le nom que les médias l’utilisent la plupart du temps pour désigner tout autre chose. Ils touchent environ 1% de la population, soit environ 600 000 personnes en France.",
    "Loin des clichés véhiculés dans les films d’horreur, les schizophrénies sont des troubles complexes qui peuvent revêtir de nombreuses apparences, allant des hallucinations et idées délirantes au retrait social et à la perte du plaisir, en passant par des difficultés cognitives. On est loin de l’image du schizophrène tueur en série.",
@@ -1676,6 +1719,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1630522644086-cf5620f0a5305769eaa0d1672ab83b4e.jpeg",
   "deezer": "324630652",
   "apple": "1000534038327",
+  "spotify": "7q2FhkaODWAJf8kucFZ2Fd",
   "description": [
    "Loin du conte de fée que l’on pourrait s’imaginer, l’enfance est une période mouvementée durant laquelle beaucoup de choses se passent. Les enfants et adolescents ne vivent pas dans un monde enchanté et déconnecté des tracas de la vie. Ils sont très sensibles à ce qui les entoure, et ont souvent une compréhension bien plus fine que celle que l’on croit. D’où l’importance de parler de tout avec les plus jeunes, souvent assoiffés de découvertes.",
    "On sait que la grande majorité des troubles psychiques se déclare avant l’âge de 25 ans. Cette période de la vie est donc capitale pour le repérage et la prise en charge précoce de la santé mentale. Aussi, les personnes migrantes et leurs enfants se retrouvent souvent dans une situation difficile dans un pays qui souvent n’est pas en mesure de leur offrir des soins adaptés.",
@@ -1719,6 +1763,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1629097987065-149a214ecab7dd6e0d438f07ebecae49.jpeg",
   "deezer": "321777782",
   "apple": "1000532426458",
+  "spotify": "7gUik02vKBBsg6GFJhWwwm",
   "description": [
    "Les troubles psychiques peuvent avoir de nombreuses répercussions sur le quotidien comme l’isolement social, ou des difficultés à trouver un emploi et à s’y maintenir.",
    "Bien entendu, les symptômes des troubles psychiques peuvent restreindre au moins temporairement les possibilités qui s’offrent à l’individu. Cependant, il serait illusoire de croire que le fardeau de la maladie expliquerait tout. Une large part de la mise au ban, consciente ou non, des personnes souffrant de troubles psychiques trouve son origine dans la vision péjorative qu’a la société de ces troubles. Ces pensées excluantes forment ce qu’on appelle la stigmatisation. Et quand la pensée se traduit en actes, on parle de discrimination.",
@@ -1768,6 +1813,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1628099472949-71d7ad73b6eda2874fefcced50afaf84.jpeg",
   "deezer": "318863842",
   "apple": "1000531023571",
+  "spotify": "3bbPnkBcbohXtOHF9drzIr",
   "description": [
    "La schizophrénie à début précoce est une forme très rare, qui ne représenterait en tout et pour tout que 1 à 2% des cas de troubles schizophréniques, eux-mêmes déjà peu fréquents. En raison de clichés erronés et stigmatisants qui perdurent malgré la multiplicité des sources d’information existantes, la schizophrénie a mauvaise presse et est souvent assimilée à tort à la violence.",
    "Déjà quand les troubles apparaissent à l’âge adulte, l’individu se retrouve fréquemment mis au ban dune société qui ne comprend pas la maladie psychique et préfère y rester totalement hermétique. Alors, quand la première crise psychotique intervient dans l’enfance, c’est tout le système familial qui est chamboulé, désorienté et surtout abandonné à son sort, face à un système de santé qui n’est pas en mesure d’offrir une prise en charge adaptée. C’est alors que le combat commence. Pas le combat contre la maladie, mais le combat pour la vie.",
@@ -1803,6 +1849,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1626931515819-460867915f85e655ad4cb69515249347.jpeg",
   "deezer": "316584552",
   "apple": "1000529661684",
+  "spotify": "3gKAuifPWJEcUpHLtiKrys",
   "description": [
    "Jusqu’à 3 Français sur 100 connaitront un jour dans leur vie une attaque de panique. Ces crises d’angoisse se manifestent par l’apparition brutale d’une peur intense associée à l’idée qu’une catastrophe va se produire de manière imminente. La première fois, la personne ne comprend pas ce qui lui arrive, elle peut avoir l’impression qu’elle va mourir ou sombrer « dans la folie ». Au-delà de la souffrance psychique que provoquent ces crises, des sensations corporelles désagréables telles que des nausées ou des vertiges sont souvent présentes.",
    "La durée de ces attaques de panique peut varier, et le contrecoup peut être dur. C’est après la première d’entre elles que le trouble s’installe, avec la peur intense et incessante qu’une nouvelle crise survienne. Cette angoisse permanente conduit souvent à des conduites d’évitement de certaines situations : transports en commun, salles de concert, lieu de travail, etc.",
@@ -1839,6 +1886,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1625670026029-c0d0e4159168d7d01f96f205f9c8f6ce.jpeg",
   "deezer": "824443492",
   "apple": "1000741815678",
+  "spotify": "14ay9tBJ3xGuEHIBDtHaza",
   "description": [
    "En France, la consommation d’alcool est banalisée, et souvent socialement valorisée : 1 Français sur 10 en consomme au quotidien, et 60% des collégiens ont déjà bu de l’alcool. Pourtant, même à faible dose, l’alcool a des conséquences délétères sur la santé de l’individu.",
    "Quand la consommation commence tôt, l’alcool peut devenir un élément central de la construction identitaire. Il peut aussi permettre de vaincre sa timidité ou servir de béquille face à un mal-être psychique, mais ce masque alcoolisé n’est qu’un leurre qui masque les cris, les SOS. Cet usage nocif chez les plus jeunes peut avoir des conséquences dramatiques : déscolarisation, rupture familiale, impact sur le développement, conduites à risques, etc.",
@@ -1876,6 +1924,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1624174497987-65f66d0ca685d707427198a42fee049a.jpeg",
   "deezer": "310111742",
   "apple": "1000526665522",
+  "spotify": "3Zy5pwE4yDE5rTtDT9eA6r",
   "description": [
    "Ils touchent moins de 2% de la population et pourtant, à entendre les bruits de couloir, on a l’impression que tout le monde en souffre. Je parle bien entendu des troubles bipolaires. Le terme est largement détourné de son sens premier, pour qualifier une personne ambivalente, changeante ou lunatique. La réalité est autre.",
    "Les troubles bipolaires sont des troubles de l’humeur complexes, qui peuvent s’exprimer de plusieurs manières : phases maniaques, phases hypomaniaques, phases dépressives, euthymie, états mixtes, c’est une véritable palette d’états qui va au-delà de la simplification induite par la notion de bipolarité. Entre le tout blanc et le tout noir, il y a une infinité de nuances.",
@@ -1911,6 +1960,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1623265959376-6c5fa29f4bc6ff4d1f101d9337c636a4.jpeg",
   "deezer": "306815982",
   "apple": "1000524879934",
+  "spotify": "6cky0dFVa9zv36ZSQHaZJN",
   "description": [
    "Vouloir être la meilleure, penser que la chance est la seule cause de sa réussite, ne pas se sentir légitime, ne pas trouver sa place, se trouver stupide et pas à la hauteur. On dit souvent que le mieux est l’ennemi du bien. Le mieux peut parfois aussi s’avérer être l’ennemi du bien-être.",
    "Savant mélange d’anxiété de performance, de honte, de perfectionnisme poussé à l’extrême, d’une faible estime de soi et d’une dévalorisation de ses réussites, le syndrome de l’imposteur est relativement fréquent. Il touche notamment beaucoup d’étudiants, et en réalité plus de 60% de la population à un moment ou l’autre de la vie.",
@@ -1955,6 +2005,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1622356522929-9dcc1b72bd255322c7344ac45655fa17.jpeg",
   "deezer": "305157942",
   "apple": "1000523850560",
+  "spotify": "4oYpXABvw7l8PGeTmlrr3X",
   "description": [
    "À l’occasion de la journée mondiale des troubles des conduites alimentaires, organisée en France par la Fédération Française Anorexie Boulimie, nous vous proposons un premier numéro hors-série dans lequel Mickael, votre hôte habituel, passe de l’autre côté du micro pour livrer son témoignage personnel de ces troubles, ses stratégies pour aller mieux et ce qui l’a poussé à créer Les Maux Bleus."
   ],
@@ -1988,6 +2039,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1621853915969-3c70acc581d4769637aabf66843eb05b.jpeg",
   "deezer": "303730032",
   "apple": "1000523218893",
+  "spotify": "6HOVnTSKrX3ExFA9ys8dLZ",
   "description": [
    "Combien parmi vos proches ont l’image d’un schizophrène violent aux personnalités multiples en lutte incessante ? Combien pensent qu’être atteint de troubles bipolaires signifie être lunatique et avoir des sautes d’humeur d’une seconde à l’autre ? Combien pensent qu’il suffit d’un peu de volonté pour se sortir d’un épisode dépressif ? Connaissez-vous des personnes publiques françaises qui ont rendu leur trouble psychique public ?",
    "Les clichés et les tabous sur la santé mentale sont encore nombreux. L’essentiel, pour nous, est aujourd’hui d’y apporter une réponse, et de tenter de déconstruire les idées reçues qui circulent encore à tort dans la société, contribuant à stigmatiser les personnes souffrant de troubles mentaux, et empêchant de ce fait leur plein épanouissement.",
@@ -2037,6 +2089,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1620804355201-4be10aceffa1fe758ed90fc7fe54408b.jpeg",
   "deezer": "663439061",
   "apple": "1000521517697",
+  "spotify": "0Xwx6lMlzoHC6SBCEFv0qw",
   "description": [
    "La dépression est un trouble de l’humeur fréquent. Si fréquent que l’Organisation Mondiale de la Santé prédit qu’elle sera la première cause d’invalidité dans le monde d’ici à 2030. Qu’on ne s’y méprenne pas : la dépression n’est pas un vague à l’âme temporaire comme on peut tous en connaître, mais un véritable état de souffrance durable. Non, il ne suffit pas « de se bouger » pour sortir d’un épisode dépressif. Il ne s’agit pas d’une affaire de volonté.",
    "La dépression a 1001 visages : grande fatigue ou insomnie, perte d’appétit et de plaisir, libido en berne, ruminations incessantes, dévalorisation de soi, désociabilisation, etc. Chaque personne, dans le contexte qui lui est propre, vit sa dépression de manière différente, et cette dernière peut avoir un impact plus ou moins important sur le fonctionnement quotidien.",
@@ -2083,6 +2136,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1619430170288-60aca5ec50bba6db0f3f232fcc382ef4.jpeg",
   "deezer": "297061522",
   "apple": "1000519116177",
+  "spotify": "7twadoO1HrrWlhR8VoWpz9",
   "description": [
    "Début avril 2021, la France a lancé sa toute première campagne nationale de santé mentale. Et pour cause, les demandes de consultations auprès de professionnels de santé mentale ont doublé depuis l’an dernier.",
    "Les derniers chiffres sont inquiétants, particulièrement chez les jeunes. Une étude menée auprès de 800 étudiants a montré que 60% d’entre eux montraient des signes de détresse psychique, un quart des signes de dépression, 40% des signes d’anxiété, et la moitié souffrait de solitude. L’Observatoire de la vie étudiante note par ailleurs un doublement des pensées suicidaires.",
@@ -2125,6 +2179,7 @@ const EPISODES = [
   "image": "https://assets.pippa.io/shows/606887bc31d3d15b89d568fe/1618149033477-d6aeb901d9a1693749b2f6e28205c53c.jpeg",
   "deezer": "294022582",
   "apple": "1000517180156",
+  "spotify": "1nOssVRNUjxkiwQWJuNyh6",
   "description": [
    "Les troubles du comportement alimentaire sont des troubles psychiques graves, caractérisés par une alimentation anormale, des comportements visant à un contrôle excessif du poids et une déformation de l’image corporelle.",
    "Des attitudes ambivalentes à l’égard du corps, une faible estime de soi et la mise en place d’un régime amaigrissant classique sont souvent à l’origine de la mise en place des troubles ainsi que de leur maintien dans un véritable cercle vicieux guidé par un désir de contrôle, qui devient obsessionnel.",
