@@ -49,6 +49,20 @@ const EPISODES = [
    "Pour en parler, nous recevons aujourd’hui Charles, un quadra qui vit avec le vitiligo, une maladie auto-immune caractérisée par la présence de zones de depigmentation de la peau. Il nous parle des répercussions psychosociales de sa maladie.",
    "Vous écoutez les Maux Bleus, en partenariat avec l’Association Française du Vitiligo."
   ],
+  "comprendre": "Le vitiligo est une maladie auto-immune. Des taches blanches apparaissent sur la peau, parce que les cellules qui produisent le pigment disparaissent. Il touche 0,5 à 1 % de la population mondiale. Sans gravité, il a souvent un impact psychologique important, car il est stigmatisant. Des traitements permettent une repigmentation, surtout sur le visage.",
+  "sources": [
+   {
+    "nom": "Inserm, Vitiligo, une maladie bénigne à l’impact psychologique souvent considérable, Santé.fr",
+    "url": "https://www.sante.fr/vitiligo-une-maladie-benigne-limpact-psychologique-souvent-considerable"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Le vitiligo, expliqué par l’Inserm",
+    "url": "https://www.sante.fr/vitiligo-une-maladie-benigne-limpact-psychologique-souvent-considerable",
+    "desc": "Comprendre la maladie, son retentissement et les traitements."
+   }
+  ],
   "invite": "Charles, pour l’Association Française du Vitiligo",
   "citation": "Le temps est passé et petit à petit j’ai pu voir que cette petite tache grandissait.",
   "transcription": true
@@ -69,6 +83,24 @@ const EPISODES = [
    "Plusieurs de nos épisodes ont été consacrés aux troubles des conduites alimentaires : anorexie, boulimie, hyperphagie. Au sein de ces troubles, ainsi que dans de nombreux autres, le rapport à soi, et en particulier à son corps, est perturbé.",
    "Dans notre société de l’image, il nous a paru important d’interroger cette relation particulière que nous entretenons avec notre enveloppe charnelle. Il s’agira aussi de mettre en lumière certains facteurs sociétaux qui peuvent la mettre à mal.",
    "Pour en parler, nous recevons aujourd’hui Guillaume Vallet, professeur d’économie, sociologue, mais aussi culturiste. Le corps est un de ses sujets d’étude privilégié. Il a d’ailleurs publié La fabrique du muscle, aux éditions L’échappée."
+  ],
+  "comprendre": "Se soucier de son apparence est courant. Cela devient un trouble quand un défaut léger ou invisible pour les autres occupe l’esprit et cause une souffrance importante. On parle d’obsession d’une dysmorphie corporelle. Dans la dysmorphie musculaire, le corps est jugé jamais assez musclé. La TCC est recommandée.",
+  "sources": [
+   {
+    "nom": "Psycom, Le TOC et les troubles apparentés",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/le-toc-et-les-troubles-apparentes/"
+   },
+   {
+    "nom": "Manuel MSD, Dysmorphophobie",
+    "url": "https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-obsessionnels-compulsifs-et-apparent%C3%A9s/dysmorphophobie"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Le TOC et les troubles apparentés",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/le-toc-et-les-troubles-apparentes/",
+    "desc": "Comprendre l’obsession d’une dysmorphie corporelle et ses traitements."
+   }
   ],
   "invite": "Guillaume Vallet",
   "citation": "J’aime l’idée de plaire mais pas au point d’en mourir.",
@@ -91,6 +123,20 @@ const EPISODES = [
    "Elles peuvent être le fait de l’entourage, proche ou moins proche, mais aussi des professionnels de santé. Ces derniers ne sont pas exempts de préjugés sur les personnes en situation de handicap psychique.",
    "Pour en parler, nous recevons aujourd’hui Pascaline, pair-aidante spécialisée en parentalité et périnatalité.",
    "Elle produit également le podcast Mères en eaux troubles qui donne la parole à des femmes qui doivent concilier troubles psychiques et maternité."
+  ],
+  "comprendre": "La période autour de la naissance peut fragiliser la santé mentale des parents. Le baby blues est fréquent et passager. La dépression du post-partum dure au moins deux semaines et demande une aide. Un trouble bipolaire ou schizophrénique peut apparaître ou s’aggraver à ce moment. Des soins existent, jusqu’aux unités parents-bébé.",
+  "sources": [
+   {
+    "nom": "Psycom, La santé mentale des parents",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-parents/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "La santé mentale des parents",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-parents/",
+    "desc": "Repères sur la santé mentale autour de la naissance et le soutien aux parents."
+   }
   ],
   "invite": "Pascaline du podcast Mères en eaux troubles",
   "citation": "On encourage nos enfants à embrasser qui ils sont. Pourquoi on ne pourrait pas le faire au niveau des parents ?",
@@ -214,6 +260,24 @@ const EPISODES = [
    "Pour en parler, nous sommes allés à la rencontre de l’équipe du CÉAPSY, le centre ressources troubles psychiques d’Île de France, qui nous explique comment fonctionne une telle structure.",
    "Vous écoutez Les Maux Bleus, un podcast de Place des Sciences."
   ],
+  "comprendre": "Les centres ressources informent et orientent les personnes vivant avec un trouble psychique, leurs proches et les professionnels. Ils aident à s’y retrouver dans les soins et l’accompagnement. En Île-de-France, le Céapsy remplit ce rôle. D’autres régions disposent de centres ressources handicap psychique.",
+  "sources": [
+   {
+    "nom": "Psycom, Les centres ressources",
+    "url": "https://www.psycom.org/sorienter/les-centres-ressources/"
+   },
+   {
+    "nom": "ARS Île-de-France, Santé mentale : les ressources et dispositifs en Île-de-France",
+    "url": "https://www.iledefrance.ars.sante.fr/sante-mentale-les-ressources-et-dispositifs-en-ile-de-france"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Les centres ressources",
+    "url": "https://www.psycom.org/sorienter/les-centres-ressources/",
+    "desc": "Les centres ressources en santé mentale, région par région."
+   }
+  ],
   "invite": "L’équipe du CÉAPSY",
   "citation": "Notre objectif, c’est de parler de santé mentale à tous les citoyens.",
   "transcription": true
@@ -301,6 +365,20 @@ const EPISODES = [
    "On le sait, la France est confrontée à une pénurie de médecins et la psychiatrie n'est pas en reste. Nous avons donc souhaité interroger plusieurs étudiants et jeunes psychiatres sur leur choix de spécialité. Ils appellent les autres étudiants à faire comme eux, choisir psychiatrie.",
    "Nous remercions tous nos intervenants ainsi que l'équipe organisatrice du Congrès."
   ],
+  "comprendre": "Le psychiatre est un médecin. Après six années d’études de médecine, il se spécialise pendant quatre ans. Il peut poser un diagnostic, prescrire des médicaments et des examens, et décider d’une hospitalisation. Le pédopsychiatre suit deux années de formation supplémentaires pour soigner les enfants et les adolescents.",
+  "sources": [
+   {
+    "nom": "Psycom, Les professionnels de la santé mentale",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-professionnels-de-la-sante-mentale/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Les professionnels de la santé mentale",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-professionnels-de-la-sante-mentale/",
+    "desc": "Qui fait quoi : psychiatre, psychologue, infirmier, pair-aidant, et d’autres métiers."
+   }
+  ],
   "invite": "Étudiants et jeunes psychiatres",
   "citation": "Je n’étais pas vraiment destinée au départ à aller vers la psychiatrie. C’est la psychiatrie qui m’a choisie finalement.",
   "transcription": true
@@ -354,6 +432,29 @@ const EPISODES = [
    "Quand on parle des aidants, c’est généralement pour dire à quel point leur engagement est difficile. Et pour cause, il n’existe quasiment aucun dispositif d’aide pour les aidants. L’épuisement peut donc vite arriver, a fortiori lorsque l’aidant doit jongler entre vie personnelle, vie professionnelle et relation d’aidance.",
    "Pour parler de ces oubliés, nous recevons aujourd’hui Hélène Rossinot, médecin de santé publique et autrice spécialiste des aidants. Elle a récemment publié son troisième livre sur le sujet, Ma famille mon job et moi, aux éditions Robert Laffont. Elle fait également partie des 40 femmes Forbes de l’année 2023 pour son engagement en faveur des aidants."
   ],
+  "comprendre": "En 2021, 9,3 millions de personnes déclaraient aider régulièrement un proche en situation de handicap ou de perte d’autonomie. Parmi elles, 500 000 avaient moins de 18 ans. Aider sur la durée peut épuiser et peser sur la santé comme sur la vie professionnelle. Garder du temps pour soi, poser ses limites et se faire aider sont des repères utiles.",
+  "sources": [
+   {
+    "nom": "DREES, Études et résultats n° 1255, 2023",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255.pdf"
+   },
+   {
+    "nom": "Psycom, Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/",
+    "desc": "Soutenir un proche, prendre soin de soi et trouver du répit."
+   },
+   {
+    "nom": "Unafam",
+    "url": "https://www.unafam.org/",
+    "desc": "Association des familles et amis de personnes vivant avec un trouble psychique : écoute, accueil, formations."
+   }
+  ],
   "invite": "Hélène Rossinot",
   "citation": "En dix ans à peu près, j’ai dû rencontrer dix aidants qui m’ont dit que ça y’est : ils ne se sentaient plus coupables… Ça fait pas beaucoup quand même !",
   "transcription": true
@@ -374,6 +475,25 @@ const EPISODES = [
    "Nous remercions chaque intervenant-e ainsi que l’équipe organisatrice de cet événement.",
    "Vous écoutez Les Maux Bleus au Congrès Français de Psychiatrie."
   ],
+  "comprendre": "De nombreux métiers interviennent en santé mentale : psychiatres, psychologues, infirmiers, ergothérapeutes, assistants de service social, et d’autres encore. Certains exercent en ville, d’autres à l’hôpital ou en ambulatoire. Les pairs-aidants et les médiateurs de santé pair, qui ont vécu un trouble et s’en sont rétablis, s’investissent dans l’entraide.",
+  "sources": [
+   {
+    "nom": "Psycom, Les professionnels de la santé mentale",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-professionnels-de-la-sante-mentale/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Les professionnels de la santé mentale",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-professionnels-de-la-sante-mentale/",
+    "desc": "Qui fait quoi : psychiatre, psychologue, infirmier, pair-aidant, et d’autres métiers."
+   },
+   {
+    "nom": "L’entraide et la pair-aidance",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/lentraide-et-la-pair-aidance/",
+    "desc": "Le rôle de l’entraide et des pairs dans le rétablissement."
+   }
+  ],
   "citation": "Le Congrès Français de Psychiatrie a permis de promouvoir les sciences de la communication auprès de la profession médicale en nous offrant justement la possibilité d’exposer les résultats de nos travaux.",
   "transcription": true
  },
@@ -392,6 +512,24 @@ const EPISODES = [
    "On estime à 200 000 le nombre de personnes vivant avec le VIH en France. 200 000 personnes qui restent encore fortement stigmatisées, injuriées, culpabilisées, et ce plus de 40 ans après la découverte du virus. 200 000 personnes à qui on prête allègrement un mode de vie délétère, sans rien connaitre de leur histoire ni même de la transmission du virus.",
    "Or, dans de nombreux pays occidentaux, il est depuis quelques années possible de vivre avec ce virus grâce à des traitements efficaces. La séropositivité au VIH n’est plus une condamnation à mort. Cela n’est malheureusement pas le cas dans toutes les régions du monde, posant la question de la solidarité internationale.",
    "Pour en parler, nous recevons Nicolas, connu sur les réseaux sociaux avec son compte SuperSero, qui nous parle de sa vie avec le VIH, sans le banaliser, son combat pour un changement de regard de la société."
+  ],
+  "comprendre": "On ne guérit pas encore du VIH, mais les traitements bloquent l’évolution de l’infection. Une personne dépistée à temps a la même espérance de vie que la population générale. Sous traitement, quand la charge virale est indétectable, elle ne transmet pas le virus par voie sexuelle. C’est le principe « indétectable égale intransmissible ».",
+  "sources": [
+   {
+    "nom": "Santé.fr, VIH/sida : 7 idées reçues qui ont la vie dure, 2025",
+    "url": "https://www.sante.fr/node/9896949"
+   },
+   {
+    "nom": "ONUSIDA, Indétectable = intransmissible, 2024",
+    "url": "https://www.unaids.org/sites/default/files/media_asset/undetectable-untransmittable_fr.pdf"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Sida Info Service",
+    "url": "https://www.sida-info-service.org/",
+    "desc": "Information, soutien et orientation sur le VIH, anonymes et gratuits."
+   }
   ],
   "invite": "Nicolas",
   "citation": "Dès que j’ai eu le VIH, on m’a dit de ne surtout en parler à personne. Je me suis alors dit ’Toi et tous les autres, je vous emmerde : je vais le crier à la terre entière.’",
@@ -634,6 +772,24 @@ const EPISODES = [
    "Émotions, diagnostic, types de thérapies, innovation, il y a beaucoup à dire. Nous pourrions consacrer de nombreux épisodes à faire le point sur toutes les facettes de la santé mentale, ses troubles et leurs prises en charge.",
    "C’est pourquoi nous recevons aujourd’hui le psychiatre David Gourion qui brossera avec nous des questionnements d’actualité en psychiatrie. Il nous parlera aussi de son livre Guérir nos âmes blessées, paru chez Marabout cette année."
   ],
+  "comprendre": "Il existe plusieurs psychothérapies : comportementales et cognitives, d’inspiration psychanalytique, familiales systémiques, de groupe. Le choix dépend de la souffrance vécue et des préférences de la personne. Un suivi dure de quelques mois à quelques années. Pour une souffrance légère ou modérée, Mon soutien psy rembourse jusqu’à 12 séances par an.",
+  "sources": [
+   {
+    "nom": "Psycom, Les psychothérapies",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-psychotherapies/"
+   },
+   {
+    "nom": "Psycom, L’organisation des soins",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-soins/lorganisation-des-soins/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Les psychothérapies",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-psychotherapies/",
+    "desc": "Les différentes approches et comment trouver un psychothérapeute."
+   }
+  ],
   "invite": "Dr David Gourion",
   "transcription": true
  },
@@ -651,6 +807,25 @@ const EPISODES = [
    "« Tes mots, nos maux » est une série podcast sur la santé mentale réalisée par les jeunes bénévoles de l’UNICEF et produite par Place des Sciences et l'équipe des Maux Bleus.",
    "© UNICEF France / Les Maux Bleus"
   ],
+  "comprendre": "Sur les réseaux sociaux, beaucoup de personnes montrent une image idéale d’elles-mêmes. Se comparer à ces vies en apparence parfaites peut faire douter de sa propre valeur. Les réseaux exposent aussi au cyberharcèlement. Bloquer et signaler permettent de se protéger. Le 3018 répond gratuitement et anonymement aux jeunes jusqu’à 25 ans.",
+  "sources": [
+   {
+    "nom": "Psycom, La santé mentale et le numérique",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-et-le-numerique/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "3018",
+    "url": "https://3018.fr/",
+    "desc": "Numéro national gratuit et anonyme contre le harcèlement et les violences numériques, par téléphone, tchat ou application."
+   },
+   {
+    "nom": "La santé mentale et le numérique",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-et-le-numerique/",
+    "desc": "Les effets des réseaux sociaux sur la santé mentale, et comment s’en protéger."
+   }
+  ],
   "transcription": false
  },
  {
@@ -666,6 +841,29 @@ const EPISODES = [
    "Dans ce 1er podcast avec les jeunes de l'UNICEF, Soprano partage ses conseils et raconte le rôle important de la musique dans la construction de son identité et le développement de sa confiance en lui.",
    "« Tes mots, nos maux » est une série podcast sur la santé mentale réalisée par les jeunes bénévoles de l’UNICEF.",
    "© UNICEF France / Les Maux Bleus"
+  ],
+  "comprendre": "Entre 12 et 25 ans, on passe de l’enfance à l’âge adulte. On apprend peu à peu à prendre confiance dans ses propres capacités. Environ la moitié des troubles psychiques se manifestent avant 14 ans. Si un mal-être dure, il est important de chercher de l’aide, auprès d’un professionnel ou de Fil Santé Jeunes.",
+  "sources": [
+   {
+    "nom": "Psycom, La santé mentale des jeunes",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-jeunes/"
+   },
+   {
+    "nom": "Santé.fr, Prenez soin de votre santé mentale à tous les âges de la vie, 2025",
+    "url": "https://www.sante.fr/prenez-soin-de-votre-sante-mentale-tous-les-ages-de-la-vie"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Fil Santé Jeunes",
+    "url": "https://www.filsantejeunes.com/",
+    "desc": "Écoute anonyme et gratuite pour les 12-25 ans, au 0 800 235 236, tous les jours de 9 h à 23 h."
+   },
+   {
+    "nom": "La santé mentale des jeunes",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-jeunes/",
+    "desc": "Repères sur la santé mentale de 12 à 25 ans et les lieux où trouver de l’aide."
+   }
   ],
   "transcription": false
  },
@@ -790,6 +988,24 @@ const EPISODES = [
    "Le 9 janvier 2022, Stromae nous faisait part de ses idées suicidaires en chantant L'Enfer au journal télévisé de TF1, le plus écouté de France. Depuis, des sportifs et des artistes ont commencé à parler de leurs troubles de santé psychiques et à s'engager dans cette vague de sensibilisation.",
    "Engagée depuis cette année pour cette cause, avec notamment sa participation au Psychodon, la chanteuse Marie-Flore nous fait le plaisir de venir parler dans cette émission. Elle nous livre son point de vue sur la santé mentale dans le milieu artistique et sur l'impact des réseaux sociaux. Ecrire est pour elle une façon de dire la souffrance, comme l'explique le titre de son dernier album Je sais pas si ça va."
   ],
+  "comprendre": "Les métiers artistiques sont souvent précaires. En 2022, une enquête auprès de 518 artistes et professionnels de la musique a relevé que 38 % gagnaient moins de 15 630 € par an. 22 % déclaraient de l’anxiété et 15 % une dépression. Les réseaux sociaux peuvent apporter du soutien, mais un usage excessif peut isoler.",
+  "sources": [
+   {
+    "nom": "Collectif CURA, Santé mentale et bien-être dans l’industrie de la musique, 2022 (étude financée par la GAM et le CNM)",
+    "url": "https://cnm.fr/wp-content/uploads/2022/10/CURA-La-DERNIERE-etude-2022.pdf"
+   },
+   {
+    "nom": "Psycom, La santé mentale et le numérique",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-et-le-numerique/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "La santé mentale et le numérique",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-et-le-numerique/",
+    "desc": "Les effets des réseaux sociaux sur la santé mentale, et comment s’en protéger."
+   }
+  ],
   "invite": "Marie-Flore",
   "transcription": true
  },
@@ -842,6 +1058,29 @@ const EPISODES = [
    "Je reçois aujourd’hui Astrid Chevance, psychiatre et chercheuse, qui a coordonné la rédaction du livre, Héloïse Young et Claire Jaffré, toutes deux également psychiatres, chercheuses et co-autrices. Nous revenons dans cet épisode spécial sur plusieurs concepts dont on parle fréquemment mais qui ne sont pas si simples à définir.",
    "En savoir plus sur le livre"
   ],
+  "comprendre": "Les idées reçues sur la santé mentale restent nombreuses. Réduire une personne à son diagnostic, en disant « un bipolaire », alimente la stigmatisation. Celle-ci retarde l’accès aux soins. Psycom recommande des formulations comme « une personne concernée par les troubles bipolaires ».",
+  "sources": [
+   {
+    "nom": "Psycom, Journalistes : pour informer sans stigmatiser",
+    "url": "https://www.psycom.org/sinformer/nos-supports-dinformation/journalistes-pour-informer-sans-stigmatiser/"
+   },
+   {
+    "nom": "Psycom, Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "En finir avec les idées fausses sur la psychiatrie et la santé mentale",
+    "url": "https://editionsatelier.com/boutique/accueil/333-en-finir-avec-les-idees-fausses-sur-la-psychiatrie-et-la-sante-mentale--9782708245709.html",
+    "desc": "L’ouvrage collectif présenté dans l’épisode, aux Éditions de l’Atelier."
+   },
+   {
+    "nom": "Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/",
+    "desc": "Comprendre la stigmatisation et agir contre elle."
+   }
+  ],
   "invite": "Astrid Chevance, Héloïse Young, Claire Jaffré",
   "transcription": true
  },
@@ -859,6 +1098,29 @@ const EPISODES = [
   "description": [
    "Avec Paula, nous avions interrogé la place des enfants dans une famille touchée par un trouble psychique. Qu’en est-il des frères et sœurs de personnes touchées ? Peu de travaux sont réalisés pour étudier la question de grandir avec un frère ou une sœur concerné par un trouble de santé mentale. Aujourd’hui, ces deux angles seront abordés dans le témoignage, puis commentés par une psychologue. En effet, notre témoin nous permet d’aborder la place de la fille, sous un angle nouveau, mais aussi la place de la sœur.",
    "Ainsi, nous recevons Chloé, dont le frère et le père vivent avec un trouble bipolaire. En deuxième partie, Chloé échangera avec Hélène Davtian, psychologue spécialisée dans la prise en charge des fratries qu’elle connait depuis plusieurs années."
+  ],
+  "comprendre": "Le trouble bipolaire d’un parent, d’un frère ou d’une sœur touche aussi ses proches. L’entourage peut apporter un soutien essentiel, sans remplacer les soignants. Aider sur la durée peut épuiser : il est utile de garder du temps pour soi. Des associations et des programmes de psychoéducation accompagnent les familles, y compris les fratries.",
+  "sources": [
+   {
+    "nom": "Psycom, Troubles bipolaires",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-bipolaires/"
+   },
+   {
+    "nom": "Psycom, Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/",
+    "desc": "Soutenir un proche et prendre soin de soi, avec des ressources pour les fratries."
+   },
+   {
+    "nom": "Unafam",
+    "url": "https://www.unafam.org/",
+    "desc": "Association des familles et amis de personnes vivant avec un trouble psychique : écoute, accueil, formations."
+   }
   ],
   "invite": "Chloé & Hélène Davtian",
   "citation": "On lui disait que c’était pas une bonne idée de skier à nouveau. Il est retombé. Il s’est vraiment fait mal, mais je pense qu’il ne sentait peut-être pas la douleur dans ce moment de manie.",
@@ -878,6 +1140,29 @@ const EPISODES = [
    "Le spectre des troubles bipolaires comporte plusieurs troubles. Avec Thomas, nous avions déjà évoqué le trouble bipolaire de type 2, qui se différencie du type 1 par une sévérité moindre et l’absence de caractéristiques psychotiques.",
    "Un troisième trouble, moins connu mais plus fréquent, est la cyclothymie. Elle se manifeste par la survenue de périodes d’humeur tantôt déprimée tantôt augmentée, mais dont l’intensité ne suffit pas pour être cliniquement qualifiées d’épisode dépressif majeur ou d’épisode hypomaniaque. Une anxiété forte est souvent présente, au côté de l’abus de substances, telles que l’alcool ou certains médicaments. La cyclothymie concernerait jusqu’à 1% de la population, et pourrait être dans certains cas annonciateurs d’un trouble bipolaire caractérisé de type 2.",
    "Pour en parler, nous sommes aujourd’hui à Tours, chez Lilian, un jeune étudiant en pharmacie qui souffre de ces fluctuations d’humeur imprévisibles. Il nous parle des conséquences de son trouble, de sa prise en charge et du caractère polymorphe des symptômes de la cyclothymie."
+  ],
+  "comprendre": "La cyclothymie est un trouble de l’humeur. Des périodes d’humeur haute et basse alternent sans atteindre l’intensité d’un épisode maniaque ou dépressif caractérisé. Elle dure au moins deux ans et précède parfois un trouble bipolaire. Elle peut s’accompagner de consommations d’alcool ou de drogues. La psychoéducation est au cœur de l’accompagnement.",
+  "sources": [
+   {
+    "nom": "Manuel MSD, Trouble cyclothymique",
+    "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/troubles-de-l-humeur/trouble-cyclothymique"
+   },
+   {
+    "nom": "Psycom, Troubles bipolaires",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-bipolaires/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Troubles bipolaires",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-bipolaires/",
+    "desc": "Comprendre les troubles bipolaires et les soins possibles."
+   },
+   {
+    "nom": "Troubles addictifs",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-addictifs/",
+    "desc": "Comprendre les addictions et les aides possibles."
+   }
   ],
   "invite": "Lilian",
   "citation": "J’ai pu voir un psychologue grâce au CMP parce que j’avais pas forcément les moyens d’en voir un en cabinet. Je pense quand même que ça m’a apporté pas mal de choses de pouvoir discuter avec quelqu’un.",
@@ -933,6 +1218,29 @@ const EPISODES = [
    "Un jour ou l’autre, 1 personne sur 5 sera touchée personnellement par un trouble psychique. Statistiquement, il est donc quasiment certain que l’une ou l’un de vos proches connaitra un problème de santé mentale. Au-delà de la souffrance vécue par la personne touchée, qu’en est-il du ressenti de l’entourage, en particulier de la famille, des enfants ?",
    "Dans les réunions associatives, on rencontre souvent des parents d’enfants souffrant d’une pathologie mentale. Les témoignages des filles et fils de se font plus rares. Pourtant, ils existent, leur parole compte. Les enfants peuvent aussi remplir le rôle d’aidant, de proche accompagnant. Sans même s’en rendre compte.",
    "Pour en parler, nous recevons aujourd’hui Paula. Elle a grandi avec une mère « malade », comme disait son père. Et si les mots ont pu manquer à une époque, le tabou et la honte ont fini par être levés. Il aura pourtant fallu du temps pour que Paula trouve enfin la pièce manquante. La pièce qui lui permettra de faire la lumière sur son histoire personnelle et d’aborder ce sujet de façon plus sereine, en famille et à notre micro."
+  ],
+  "comprendre": "Des enfants et des adolescents aident un parent qui vit avec un trouble psychique : on parle de jeunes aidants. En 2021, 500 000 mineurs de 5 ans ou plus se déclaraient proches aidants, toutes situations confondues. Des associations leur proposent des temps de répit et d’expression, comme les ateliers JADE pour les 8-18 ans.",
+  "sources": [
+   {
+    "nom": "DREES, Études et résultats n° 1255, 2023",
+    "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2023-02/ER1255.pdf"
+   },
+   {
+    "nom": "Psycom, Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "JADE, Jeunes AiDants Ensemble",
+    "url": "https://jeunes-aidants.com/",
+    "desc": "Ateliers artistiques et séjours de répit pour les jeunes aidants."
+   },
+   {
+    "nom": "Le soutien d’un proche",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-soutien-dun-proche/",
+    "desc": "Soutenir un proche et prendre soin de soi, avec des ressources pour les jeunes."
+   }
   ],
   "invite": "Paula",
   "transcription": true
@@ -1032,6 +1340,29 @@ const EPISODES = [
    "Ce sentiment de honte est sans doute dû à l’association encore très présente entre santé mentale et « folie », terme fourre-tout sous lequel on regroupe à peu près tout ce que la société rejette. Parler de sa santé mentale, ou pire encore dire être suivi par un professionnel de santé mentale, reviendrait se mettre à la marge de la société. Les préjugés et clichés sont rudes et persistants autour de la prise en charge psychiatrique et psychologique. En parler et expliquer restent les seules manières de favoriser le franchissement de la porte d’un professionnel pour enfin accepter que la santé mentale ne vaut pas moins que la santé physique.",
    "Je reçois aujourd’hui David Masson, psychiatre spécialisé en réhabilitation psychosociale. Il s’engage au quotidien pour la déstigmatisation de la santé mentale et la lutte contre les idées reçues qui entourent des troubles qui fascinent mais sont caricaturés à outrance, jusqu’à en perdre tout sens. Il démystifie avec nous la prise en charge psychiatrique, afin que celles et ceux qui en ressentent le besoin n’aient plus honte d’aller consulter."
   ],
+  "comprendre": "Diagnostic ou pas, une souffrance psychique doit être entendue. Le médecin généraliste peut être un premier interlocuteur. Les centres médico-psychologiques, publics, proposent des soins en grande partie pris en charge par la Sécurité sociale. Pour une souffrance légère ou modérée, Mon soutien psy rembourse des séances chez un psychologue partenaire.",
+  "sources": [
+   {
+    "nom": "Psycom, L’organisation des soins",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-soins/lorganisation-des-soins/"
+   },
+   {
+    "nom": "Psycom, Mythes et réalités sur la santé mentale, 2022",
+    "url": "https://www.psycom.org/wp-content/uploads/2023/11/PSYCOM_MYTHES_ET_REALITES_SM_Affiches_A3_2022.pdf"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Le dictionnaire des lieux",
+    "url": "https://www.psycom.org/sorienter/le-dictionnaire-des-lieux/",
+    "desc": "Les lieux de soin et d’accompagnement en santé mentale, expliqués."
+   },
+   {
+    "nom": "L’organisation des soins",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/les-soins/lorganisation-des-soins/",
+    "desc": "Où consulter, et comment les soins sont pris en charge."
+   }
+  ],
   "invite": "Dr David Masson",
   "transcription": true
  },
@@ -1050,6 +1381,24 @@ const EPISODES = [
    "S’il est possible de mettre certains éléments du réel sur la table commune pour en discuter, il y en a d’autres qui ne se partagent pas. Quand une personne se retrouve entièrement plongée dans une réalité qui lui est propre et qui ne peut être partagée avec autrui, on parle de délire. Etymologiquement, le délire renvoie à l’idée d’une sorte de piste, d’un déraillement.",
    "Sortir des sentiers battus de la réalité peut mener à un long voyage, loin des siens, et loin de soi. Sur les conseils d’un ami, notre invitée a décidé de faire le récit de ce voyage, en collectant autant d’informations qu’elle le pouvait auprès de son entourage. En effet, comment garder la trace d’une expérience aussi intense quand on n’en a quasiment plus aucun souvenir si ce n’est la douleur ?",
    "Je reçois aujourd’hui Anne Révah, professeure de pédopsychiatrie et auteure. Pendant de nombreuses années, elle a cru comprendre la souffrance de ses patients, jusqu’au jour où elle a été happée dans le tourbillon de douleur physique et psychique de la mélancolie délirante. C’est alors qu’elle a pris conscience que, non, elle n’avait pas compris. Cette souffrance est indicible. Elle la touche du doigt dans son roman autobiographique L’intime étrangère."
+  ],
+  "comprendre": "Certaines dépressions sévères s’accompagnent d’idées délirantes : on parle de mélancolie délirante. Le syndrome de Cotard, rare, peut en faire partie : la personne est convaincue que son corps ou certains de ses organes n’existent plus. Ces situations justifient une hospitalisation d’emblée, puis un traitement associant médicament et psychothérapie.",
+  "sources": [
+   {
+    "nom": "HAS, Dépression de l’adulte : repérage et prise en charge initiale",
+    "url": "https://has-sante.fr/jcms/pprd_2974237/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"
+   },
+   {
+    "nom": "Debruyne H. et coll., Cotard’s syndrome: a review, Current Psychiatry Reports, 2009",
+    "url": "https://doi.org/10.1007/s11920-009-0031-z"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Troubles dépressifs",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-depressifs/",
+    "desc": "Comprendre les troubles dépressifs et les soins possibles."
+   }
   ],
   "rediff": "8 septembre 2024",
   "invite": "Pr Anne Révah",
@@ -1103,6 +1452,24 @@ const EPISODES = [
    "Mathieu, c’est le prénom qu’aurait du porter notre invité s’il était né dans un corps de garçon. Cependant, il est né avec un sexe biologique de fille. Les années passant, il s’est rendu compte que ce qu’il était au fond de lui n’était pas ce que son corps lui imposait d’être : il préférait les jeux culturellement pratiqués par les garçons, il préférait qu’on le genre au masculin et qu’on utilise un pendant masculin de son prénom de naissance.",
    "Reçue avec bienveillance par ses amis et sa famille, la discordance entre son genre et celui qu'on lui avait assigné à la naissance l’a malgré tout fait souffrir pendant plusieurs années avant de trouver un chemin vers le mieux-être. A l’heure actuelle, il n’est pas possible d’avoir une estimation fiable du nombre de personnes concernées par la transidentité, en raison des représentations sociétales ancrées qui ne favorisent ni la reconnaissance, ni l’accompagnement vers l’accomplissement de soi.",
    "Je reçois aujourd’hui Charly, un jeune homme qui a souhaité s’exprimer sur le vécu de sa transidentité et sur le parcours qu’il a suivi pour enfin se sentir bien dans sa tête et bien dans son corps. Après notre entretien, il nous a confié que malgré les difficultés qu’il a du traverser, il est aujourd’hui heureux. Heureux de simplement pouvoir être lui."
+  ],
+  "comprendre": "Une personne trans a une identité de genre qui ne correspond pas au sexe assigné à sa naissance. La transidentité n’est pas un trouble psychique : l’OMS l’a retirée de cette catégorie en 2019. Les discriminations restent fréquentes : en France, 64 % des personnes trans en déclarent une dans l’année. Elles créent un stress chronique qui pèse sur la santé mentale.",
+  "sources": [
+   {
+    "nom": "HAS, Transition de genre : premières recommandations sur la prise en charge de l’adulte, 2025",
+    "url": "https://has-sante.fr/jcms/p_3636602/fr/transition-de-genre-la-has-publie-les-premieres-recommandations-sur-la-prise-en-charge-medicale-de-l-adulte"
+   },
+   {
+    "nom": "Psycom, La santé mentale des LGBT+",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-lgbt/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "La santé mentale des LGBT+",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-lgbt/",
+    "desc": "Repères sur la santé mentale des personnes LGBT+ et les lieux de soutien."
+   }
   ],
   "invite": "Charly",
   "citation": "Je demandais toujours à être genré au masculin pour le jeu, parce que ça me faisait du bien. Ca me faisait me sentir plus moi. Je ne savais pas que c’était la transidentité, juste je me sentais mieux quand on me disait IL",
@@ -1261,6 +1628,28 @@ const EPISODES = [
    "Pour évoquer ces sujets, je reçois aujourd’hui le Pr. Marie-Rose Moro, psychiatre de l’enfant et de l’adolescent, professeure des universités, cheffe de service de la Maison de Solenn, et, entre autres, directrice de la revue L’Autre, qui nous fait l’honneur d’être avec nous. Elle publie cette année « 50 questions sur les bébés, les enfants et les adolescents. Comment devenir des parents ordinaires ? » et « Quand ça va, quand ça va pas. Leur(s) famille(s) expliquée(s) aux enfants et aux parents ! ».",
    "Aujourd’hui, nous parlerons de l’enfance, de l’adolescence, de la situation de la pédopsychiatrie et des recherches et actions pour promouvoir la santé mentale des personnes en situation difficile, comme les personnes migrantes."
   ],
+  "comprendre": "Environ la moitié des troubles psychiques se manifestent avant 14 ans. Repérée tôt, une souffrance chez l’enfant peut souvent s’améliorer rapidement. Pour les familles migrantes, des consultations transculturelles réunissent plusieurs thérapeutes de cultures différentes, avec un interprète si besoin. Elles sont proposées quand les soins habituels n’ont pas suffi.",
+  "sources": [
+   {
+    "nom": "Santé.fr, Prenez soin de votre santé mentale à tous les âges de la vie, 2025",
+    "url": "https://www.sante.fr/prenez-soin-de-votre-sante-mentale-tous-les-ages-de-la-vie"
+   },
+   {
+    "nom": "Psycom, La santé mentale des enfants",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-enfants/"
+   },
+   {
+    "nom": "AP-HP, Les consultations transculturelles, 2025",
+    "url": "https://www.aphp.fr/actualites/les-consultations-transculturelles-une-offre-de-soins-psychiatriques-pionniere-pour-les"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "La santé mentale des enfants",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-enfants/",
+    "desc": "Repérer une souffrance chez l’enfant et savoir à qui s’adresser."
+   }
+  ],
   "invite": "Marie-Rose Moro",
   "transcription": true
  },
@@ -1278,6 +1667,33 @@ const EPISODES = [
    "Bien entendu, les symptômes des troubles psychiques peuvent restreindre au moins temporairement les possibilités qui s’offrent à l’individu. Cependant, il serait illusoire de croire que le fardeau de la maladie expliquerait tout. Une large part de la mise au ban, consciente ou non, des personnes souffrant de troubles psychiques trouve son origine dans la vision péjorative qu’a la société de ces troubles. Ces pensées excluantes forment ce qu’on appelle la stigmatisation. Et quand la pensée se traduit en actes, on parle de discrimination.",
    "Le taux de chômage des personnes en situation de handicap est doublé par rapport à celui de la population générale, et il semble que les personnes en situation de handicap psychique soient encore plus affectées. Selon le Défenseur des droits, l’état de santé et le handicap sont la première cause de discrimination en France. Or, le travail peut être un puissant moteur du rétablissement : il contribue à l’inclusion sociale, à la construction de l’individu, mais aussi à son estime de soi. Tous ces facteurs sont à même d’améliorer la qualité de vie de l’individu et de favoriser son rétablissement personnel.",
    "Pour évoquer ces sujets importants, je reçois aujourd’hui le Dr. Nicolas Rainteau, psychiatre au CHU de Montpelier et au C2R Jean Minvielle. Il fait avec nous le point sur la situation et sur les pistes d’amélioration qu’il tente de mettre en œuvre en proposant une prise en charge personnalisée et humaine au plus proche des besoins de chacune et chacun."
+  ],
+  "comprendre": "Se rétablir n’est pas synonyme de guérir : le trouble peut rester présent sans empêcher de faire des projets. Penser que les personnes concernées ne peuvent pas travailler est une idée reçue. La stigmatisation freine pourtant l’accès aux soins et à l’emploi. L’emploi accompagné, avec un job coach, aide à trouver et à garder un emploi.",
+  "sources": [
+   {
+    "nom": "Psycom, Le rétablissement des troubles psychiques",
+    "url": "https://www.psycom.org/sinformer/le-retablissement/le-retablissement-des-troubles-psy/"
+   },
+   {
+    "nom": "Psycom, Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/"
+   },
+   {
+    "nom": "Mon parcours handicap, Être salarié avec un dispositif d’emploi accompagné",
+    "url": "https://www.monparcourshandicap.gouv.fr/emploi/etre-salarie-en-milieu-ordinaire-avec-un-dispositif-demploi-accompagne"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "L’emploi accompagné",
+    "url": "https://www.monparcourshandicap.gouv.fr/emploi/etre-salarie-en-milieu-ordinaire-avec-un-dispositif-demploi-accompagne",
+    "desc": "Le dispositif, les conditions d’accès et le rôle du job coach."
+   },
+   {
+    "nom": "Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/",
+    "desc": "Comprendre la stigmatisation et agir contre elle."
+   }
   ],
   "invite": "Nicolas Rainteau",
   "transcription": true
@@ -1504,6 +1920,33 @@ const EPISODES = [
    "Ces clichés peuvent être abordés de plusieurs manières, selon les intérêts propres à chacun. Nous avons choisi de les aborder aujourd’hui sous le prisme de la pop culture. Vous entendrez donc parler dans cet épisode de Mariah Carey, d’Angelina Jolie ou encore d’Alexander McQueen.",
    "Je reçois aujourd’hui le Dr. Jean-Victor Blanc, psychiatre à l’hôpital Saint-Antoine, auteur du livre Pop & Psy, paru en 2019, et qui travaille au quotidien pour la déstigmatiser les troubles mentaux et améliorer le quotidien des personnes en souffrance psychique."
   ],
+  "comprendre": "Une idée reçue tenace associe trouble psychique et danger. Les personnes vivant avec un trouble psychique sont pourtant plus souvent victimes de violence qu’auteurs d’agressions. Les troubles schizophréniques et bipolaires concernent chacun 1 % de la population et sont à l’origine de 3 à 5 % des actes violents. La stigmatisation retarde l’accès aux soins.",
+  "sources": [
+   {
+    "nom": "Psycom, Mythes et réalités sur la santé mentale, 2022",
+    "url": "https://www.psycom.org/wp-content/uploads/2023/11/PSYCOM_MYTHES_ET_REALITES_SM_Affiches_A3_2022.pdf"
+   },
+   {
+    "nom": "HAS, Dangerosité psychiatrique, communiqué, 2011",
+    "url": "https://www.has-sante.fr/jcms/c_1069484/fr/dangerosite-psychiatrique-reperer-les-signes-d-alerte-pour-prevenir-les-actes-de-violence"
+   },
+   {
+    "nom": "Psycom, Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Ce qu’on peut faire contre la stigmatisation",
+    "url": "https://www.psycom.org/sinformer/la-stigmatisation/ce-quon-peut-faire-contre-la-stigmatisation/",
+    "desc": "Comprendre la stigmatisation et agir contre elle."
+   },
+   {
+    "nom": "Journalistes : pour informer sans stigmatiser",
+    "url": "https://www.psycom.org/sinformer/nos-supports-dinformation/journalistes-pour-informer-sans-stigmatiser/",
+    "desc": "Les clichés les plus courants et les mots pour les éviter."
+   }
+  ],
   "invite": "Jean-Victor Blanc",
   "transcription": true
  },
@@ -1567,6 +2010,25 @@ const EPISODES = [
    "Les étudiants sont un groupe particulièrement vulnérable. Ils sont dans une période de transition entre le cocon familial protecteur et les responsabilités de l’âge adulte. La pandémie de coronavirus a mis un coup d’arrêt quasi-total à toute sociabilité, part essentielle de la période estudiantine, durant laquelle le jeune adulte se construit socialement et professionnellement. Le président de l’Université de Strasbourg parle même de « mort sociale des étudiants, bloqués derrière leur écran ».",
    "L’étude COVIPREV montre que 40% des Français souhaiteraient disposer d’une ligne d’écoute téléphonique. De tels dispositifs existent, mais ils sont méconnus.",
    "Je reçois aujourd’hui Patrick Skehan, délégué général de l’association Nightline. Il revient avec nous sur la situation des étudiants, l’impact de la crise actuelle, et nous explique comment les initiatives telles que Nightline peuvent venir en aide aux étudiants qui expriment un besoin simple, mais pourtant fondamental : celui de parler, de parler à quelqu’un, quelqu’un qui voudrait simplement les écouter."
+  ],
+  "comprendre": "La santé mentale des étudiants reste fragile. En 2024, près d’un quart présentaient des signes de détresse psychologique, et 16 % avaient eu des pensées suicidaires dans l’année. Plus de la moitié n’avaient jamais consulté de psychologue. Des lignes d’écoute, comme Nightline, sont tenues par et pour des étudiants.",
+  "sources": [
+   {
+    "nom": "Observatoire national de la vie étudiante, Bien-être et santé des étudiant·es, Cahiers de l’OVE, 2026",
+    "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-09/OVE%20-%20Cahiers%20de%20l%27OVE%20-%20juillet%202026%20-%20Bien-e%CC%82tre%20et%20sante%CC%81%20des%20e%CC%81tudiants_0.pdf"
+   }
+  ],
+  "ressources": [
+   {
+    "nom": "Nightline",
+    "url": "https://www.nightline.fr/",
+    "desc": "Écoute nocturne, gratuite et anonyme, par et pour les étudiants, par téléphone ou tchat."
+   },
+   {
+    "nom": "La santé mentale des jeunes",
+    "url": "https://www.psycom.org/sinformer/la-sante-mentale/la-sante-mentale-des-jeunes/",
+    "desc": "Repères sur la santé mentale de 12 à 25 ans et les lieux où trouver de l’aide."
+   }
   ],
   "invite": "Patrick Skehan",
   "transcription": true
