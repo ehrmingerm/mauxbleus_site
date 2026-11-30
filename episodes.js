@@ -791,6 +791,7 @@ const EPISODES = [
    }
   ],
   "invite": "Dr David Gourion",
+  "citation": "Il faut porter l’ambition thérapeutique encore plus loin, parce que nos patients en ont besoin, ils le méritent, et que l’espoir il est là.",
   "transcription": true
  },
  {
@@ -1007,6 +1008,7 @@ const EPISODES = [
    }
   ],
   "invite": "Marie-Flore",
+  "citation": "Je pense que c’est important de se ressentir, et si on ressent des choses qui nous semblent désagréables il faut en parler, à un ami ou des professionnels, et ne pas laisser les choses s’installer.",
   "transcription": true
  },
  {
@@ -1082,6 +1084,7 @@ const EPISODES = [
    }
   ],
   "invite": "Astrid Chevance, Héloïse Young, Claire Jaffré",
+  "citation": "Ce n’est pas parce qu’on a une maladie chronique qu’on est condamné à vivre mal.",
   "transcription": true
  },
  {
@@ -1243,6 +1246,7 @@ const EPISODES = [
    }
   ],
   "invite": "Paula",
+  "citation": "À partir de là vraiment je dirais que j’ai eu un déclic où je me suis dit, mais là je n’ai plus honte d’en parler.",
   "transcription": true
  },
  {
@@ -1323,6 +1327,7 @@ const EPISODES = [
    }
   ],
   "invite": "Dr Jean-Victor Blanc",
+  "citation": "Il ne s’agit pas non plus de diaboliser tout comportement plaisant, mais pour le coup de ne pas non plus nier la souffrance qui peut être associée à certains comportements.",
   "transcription": true
  },
  {
@@ -1364,6 +1369,7 @@ const EPISODES = [
    }
   ],
   "invite": "Dr David Masson",
+  "citation": "Je suis médecin, mais je suis humain avant tout, et donc humain avec des qualités et plein de défauts.",
   "transcription": true
  },
  {
@@ -1572,6 +1578,7 @@ const EPISODES = [
    }
   ],
   "invite": "Charles-Edouard Notredame & Nathalie Pauwels",
+  "citation": "On peut parler du suicide, je dirais même qu’on doit parler du suicide, mais on ne doit pas en parler n’importe comment.",
   "transcription": true
  },
  {
@@ -1651,6 +1658,7 @@ const EPISODES = [
    }
   ],
   "invite": "Marie-Rose Moro",
+  "citation": "S’asseoir tranquillement, parler avec eux, et leur dire de manière bienveillante peut-être il y a quelque chose qui t’inquiète et c’est ça qui te fait mal.",
   "transcription": true
  },
  {
@@ -1696,6 +1704,7 @@ const EPISODES = [
    }
   ],
   "invite": "Nicolas Rainteau",
+  "citation": "Je pense que protéger de la vie n’a jamais protégé de la maladie.",
   "transcription": true
  },
  {
@@ -1762,6 +1771,7 @@ const EPISODES = [
    }
   ],
   "invite": "Alexis",
+  "citation": "Je sais que moi ça m’aide au quotidien de voir que je suis pas seul, ça revient, mais je ne suis pas seul.",
   "transcription": true
  },
  {
@@ -1798,6 +1808,7 @@ const EPISODES = [
    }
   ],
   "invite": "Baptiste",
+  "citation": "Je me suis très longtemps senti coupable avec beaucoup de honte […]. Dans la sobriété je me suis rendu compte d’une seule chose, c’est que je n’étais pas une mauvaise personne.",
   "transcription": true
  },
  {
@@ -1830,6 +1841,7 @@ const EPISODES = [
    }
   ],
   "invite": "Thomas",
+  "citation": "La frontière je la cerne, je l’ai nommée, je la repère et j’ai réussi à créer cette géographie de savoir ce qui m’appartient et ce qui ne m’appartient pas.",
   "transcription": true
  },
  {
@@ -1902,6 +1914,7 @@ const EPISODES = [
    }
   ],
   "invite": "Mickael",
+  "citation": "La première chose que ça a suscitée chez moi, c’est que je me suis senti moins seul, et c’est là que j’ai compris en fait vraiment à quoi pouvait servir ce podcast.",
   "transcription": true
  },
  {
@@ -1948,6 +1961,7 @@ const EPISODES = [
    }
   ],
   "invite": "Jean-Victor Blanc",
+  "citation": "Est-ce que c’est mieux d’en parler quitte à recevoir de la discrimination ? Ou est-ce que c’est mieux de le cacher, vivre avec ça et porter ça tout seul ?",
   "transcription": true
  },
  {
@@ -1992,6 +2006,7 @@ const EPISODES = [
    }
   ],
   "invite": "Alexandre",
+  "citation": "Ça ira mieux. Ça ira mieux dès que vous en parlerez à quelqu’un de confiance qui peut vous tendre la main et qui peut vous aider.",
   "transcription": true
  },
  {
@@ -2031,6 +2046,7 @@ const EPISODES = [
    }
   ],
   "invite": "Patrick Skehan",
+  "citation": "L’idée derrière Nightline c’est la possibilité de parler avec un pair, quelqu’un qui est peut être plus à même de comprendre ce qu’on est en train de vivre.",
   "transcription": true
  },
  {
