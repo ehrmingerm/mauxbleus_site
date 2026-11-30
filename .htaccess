@@ -18,8 +18,10 @@ RewriteBase /
 # Certificats HTTPS (Let's Encrypt) : ne jamais rediriger
 RewriteRule ^\.well-known/ - [L]
 
-# Une seule adresse pour le site : sans « www »
-RewriteCond %{HTTP_HOST} ^www\.placedessciences\.fr$ [NC]
+# Une seule adresse pour le site : placedessciences.fr, sans « www ».
+# lesmauxbleus.fr et les variantes en « www » y renvoient, en gardant la page demandée.
+RewriteCond %{HTTP_HOST} ^www\.placedessciences\.fr$ [NC,OR]
+RewriteCond %{HTTP_HOST} ^(www\.)?lesmauxbleus\.fr$ [NC]
 RewriteRule ^ https://placedessciences.fr%{REQUEST_URI} [R=301,L]
 
 # Forcer le HTTPS : à activer seulement si l'hébergeur ne le fait pas déjà.
