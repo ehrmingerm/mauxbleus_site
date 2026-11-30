@@ -335,6 +335,7 @@ details.transcription .texte{padding:0 6px 20px 0;max-height:70vh;overflow:auto}
   const meta=[TYPES[e.type], se, e.duree+'\u00a0min', e.date||(e.rediff?'Rediffusion du '+e.rediff:'')].filter(Boolean).join(' · ');
   const deezer=e.deezer?'https://www.deezer.com/fr/episode/'+e.deezer:SHOW.deezer;
   const apple=e.apple?SHOW.apple+'?i='+e.apple:SHOW.apple;
+  const spotify=e.spotify?'https://open.spotify.com/episode/'+e.spotify:SHOW.spotify;
   hero.innerHTML=`${illustration(e,i,'vignette-grande')}
     <div>
       <p class="sur-titre">${echapper(e.theme)}</p>
@@ -343,7 +344,7 @@ details.transcription .texte{padding:0 6px 20px 0;max-height:70vh;overflow:auto}
       <p class="ep-meta">${meta}</p>
       <div class="ecoute">
         <a href="${apple}">Apple Podcasts ↗</a>
-        <a href="${SHOW.spotify}">Spotify ↗</a>
+        <a href="${spotify}">Spotify ↗</a>
         <a href="${deezer}">Deezer ↗</a>
       </div>
     </div>`;
