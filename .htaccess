@@ -1,0 +1,76 @@
+# Les Maux Bleus — placedessciences.fr
+# Redirections permanentes (301) des adresses de l'ancien site vers le nouveau.
+
+Options -Indexes
+
+# Ce fichier ne doit pas être lisible depuis le web
+<IfModule mod_authz_core.c>
+<Files ".htaccess">
+Require all denied
+</Files>
+</IfModule>
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Certificats HTTPS (Let's Encrypt) : ne jamais rediriger
+RewriteRule ^\.well-known/ - [L]
+
+# Une seule adresse pour le site : sans « www »
+RewriteCond %{HTTP_HOST} ^www\.placedessciences\.fr$ [NC]
+RewriteRule ^ https://placedessciences.fr%{REQUEST_URI} [R=301,L]
+
+# Forcer le HTTPS : à activer seulement si l'hébergeur ne le fait pas déjà.
+# Retirer les « # » des trois lignes suivantes, puis vérifier que le site s'affiche.
+# RewriteCond %{HTTPS} !=on
+# RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+# RewriteRule ^ https://placedessciences.fr%{REQUEST_URI} [R=301,L]
+
+# La page d'accueil a une seule adresse : / (et non /index.html)
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://placedessciences.fr/ [R=301,L]
+
+# Anciennes pages qui ont un équivalent sur le nouveau site
+RewriteRule ^episodes-podcast-sante-mentale-maux-bleus/?$ https://placedessciences.fr/episodes.html [R=301,L,NC]
+RewriteRule ^podcast-sante-mentale-themes-maux-bleus/?$ https://placedessciences.fr/episodes.html [R=301,L,NC]
+RewriteRule ^est-ce-le-bon-moment-pour-moi-ecoute-podcast-sante-mentale/?$ https://placedessciences.fr/LMBaudi.html [R=301,L,NC]
+RewriteRule ^comment-recommander-les-maux-bleus-a-un-patient/?$ https://placedessciences.fr/LMBpro.html [R=301,L,NC]
+
+# Anciennes adresses WordPress du type /?p=123 ou /?page_id=45
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id|cat|tag|s|m|feed|attachment_id)= [NC]
+RewriteRule ^(index\.php)?$ https://placedessciences.fr/? [R=301,L]
+
+# Fichiers de l'ancien WordPress, même s'ils restaient sur le serveur
+RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/|$) https://placedessciences.fr/ [R=301,L,NC]
+RewriteRule ^(wp-[^/]*\.php|xmlrpc\.php|index\.php)$ https://placedessciences.fr/ [R=301,L,NC]
+
+# Toutes les autres anciennes adresses (/nos-podcasts/…, /blog/…, etc.) :
+# tout ce qui n'existe pas sur le nouveau site renvoie vers l'accueil.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ https://placedessciences.fr/ [R=301,L]
+</IfModule>
+
+# Types de fichiers
+AddType application/xml .xml
+AddType image/x-icon .ico
+AddDefaultCharset utf-8
+AddCharset utf-8 .js .html .txt .xml
+
+# Mise en cache par les navigateurs (accélère le site)
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/x-icon "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 day"
+ExpiresByType text/javascript "access plus 1 day"
+ExpiresByType text/html "access plus 1 hour"
+</IfModule>
+
+# Compression des pages et du texte
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript text/javascript application/xml image/svg+xml
+</IfModule>

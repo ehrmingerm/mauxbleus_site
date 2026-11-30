@@ -6,6 +6,24 @@
 <meta name="color-scheme" content="light">
 <title>Épisode — Les Maux Bleus</title>
 <meta name="description" content="Un épisode du podcast Les Maux Bleus : repères sur le sujet abordé, ressources et transcription.">
+<!-- SEO : début -->
+<link rel="canonical" href="https://placedessciences.fr/episode.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#191472">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maux Bleus">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Épisode — Les Maux Bleus">
+<meta property="og:description" content="Un épisode du podcast Les Maux Bleus : repères sur le sujet abordé, ressources et transcription.">
+<meta property="og:url" content="https://placedessciences.fr/episode.html">
+<meta property="og:image" content="https://placedessciences.fr/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pochette du podcast Les Maux Bleus">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SEO : fin -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -331,6 +349,38 @@ details.transcription .texte{padding:0 6px 20px 0;max-height:70vh;overflow:auto}
   }
   const e=EPISODES[i];
   document.title=e.titre+' — '+e.theme+' — Les Maux Bleus';
+  /* Référencement : description, adresse canonique, partage et données structurées de l'épisode */
+  (function(){
+    const site='https://placedessciences.fr/', url=site+'episode.html?e='+e.slug;
+    const alerte=/3114|composez le 15|faites le 15|Hébergé|Bonne écoute|^Vous écoutez/i;
+    const para=(e.description||[]).find(p=>!alerte.test(p));
+    const resume=(para||e.titre+' — '+e.theme).replace(/\s+/g,' ').slice(0,300);
+    const image=site+'illustrations/'+e.slug+'.jpg';
+    const regle=(sel,val,attr)=>{const n=document.querySelector(sel);if(n)n.setAttribute(attr||'content',val);};
+    regle('meta[name="description"]',resume);
+    regle('link[rel="canonical"]',url,'href');
+    regle('meta[property="og:type"]','article');
+    regle('meta[property="og:title"]',document.title);
+    regle('meta[property="og:description"]',resume);
+    regle('meta[property="og:url"]',url);
+    regle('meta[property="og:image"]',image);
+    regle('meta[property="og:image:width"]','800');
+    regle('meta[property="og:image:height"]','800');
+    regle('meta[property="og:image:alt"]','Illustration de l’épisode '+e.titre);
+    const mois={janvier:'01',février:'02',mars:'03',avril:'04',mai:'05',juin:'06',juillet:'07',août:'08',septembre:'09',octobre:'10',novembre:'11',décembre:'12'};
+    const d=(e.date||'').match(/^(\d{1,2}) (\S+) (\d{4})$/);
+    const ld={'@context':'https://schema.org','@type':'PodcastEpisode','name':e.titre,'url':url,
+      'description':resume,'image':image,'inLanguage':'fr','about':e.theme,
+      'partOfSeries':{'@type':'PodcastSeries','@id':site+'#podcast','name':'Les Maux Bleus','url':site}};
+    if(d&&mois[d[2]])ld.datePublished=d[3]+'-'+mois[d[2]]+'-'+d[1].padStart(2,'0');
+    if(e.duree)ld.timeRequired='PT'+e.duree+'M';
+    if(e.episode)ld.episodeNumber=e.episode;
+    if(e.saison)ld.partOfSeason={'@type':'PodcastSeason','seasonNumber':e.saison};
+    const plateformes=[e.apple&&SHOW.apple+'?i='+e.apple,e.spotify&&'https://open.spotify.com/episode/'+e.spotify,e.deezer&&'https://www.deezer.com/fr/episode/'+e.deezer].filter(Boolean);
+    if(plateformes.length)ld.sameAs=plateformes;
+    const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);
+    document.head.appendChild(sc);
+  })();
   const se=e.saison?('Saison '+e.saison+(e.episode?', épisode '+e.episode:'')):'';
   const meta=[TYPES[e.type], se, e.duree+'\u00a0min', e.date||(e.rediff?'Rediffusion du '+e.rediff:'')].filter(Boolean).join(' · ');
   const deezer=e.deezer?'https://www.deezer.com/fr/episode/'+e.deezer:SHOW.deezer;
